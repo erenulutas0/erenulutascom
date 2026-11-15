@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 Kasım 2026 — Eren&#39;in Mühendislik Gazetesi</title>
+<meta name="description" content="Uber, sorgu motorunu JVM’den C++’a taşırken hızdan çok operasyonel olgunluğun zor kısım olduğunu anlatıyor. Meta ise GPU’lar yeni yetenekler eklerken derleyicinin geride kalması sorununu yeni bir soyutlamayla çözüyor.">
+<meta name="author" content="Eren Ulutaş">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131310" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:title" content="10 Kasım 2026 — Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:description" content="Uber, sorgu motorunu JVM’den C++’a taşırken hızdan çok operasyonel olgunluğun zor kısım olduğunu anlatıyor. Meta ise GPU’lar yeni yetenekler eklerken derleyicinin geride kalması sorununu yeni bir soyutlamayla çözüyor.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://erenulutas.com/sayi/2026-11-10/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://erenulutas.com/sayi/2026-11-10/">
+<link rel="alternate" type="application/rss+xml" title="Eren&#39;in Mühendislik Gazetesi" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/static/style.css?v=eae14b0f">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<script>
+  // Tema tercihini ilk boyamadan önce uygula (flash olmasın)
+  (function () {
+    try {
+      var t = localStorage.getItem('tema');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark">EU</span>
+      <span class="logo-text">
+        <strong>Eren&#39;in Mühendislik Gazetesi</strong>
+        <em>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</em>
+      </span>
+    </a>
+    <nav class="masthead-nav" aria-label="Ana menü">
+      <a href="/">Bugün</a>
+      <a href="/arsiv/" aria-current="page">Arşiv</a>
+      <a href="/ara/">Ara</a>
+      <a href="/hakkinda/">Hakkında</a>
+      <button id="tema" class="tema" type="button" aria-label="Açık/koyu temayı değiştir" title="Açık/koyu tema">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></g></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" id="ilerleme" aria-hidden="true"></div>
+</header>
+
+<main id="icerik">
+<div class="wrap">
+
+  <header class="edition-head">
+  <div class="edition-bar">
+    <span class="edition-no">Sayı 78</span>
+    <h1 class="edition-date"><time datetime="2026-11-10">10 Kasım 2026, Salı</time></h1>
+    <nav class="edition-nav" aria-label="Sayılar arası gezinme">
+<a href="/sayi/2026-11-09/" rel="prev"><span aria-hidden="true">←</span> 9 Kasım 2026</a><a href="/sayi/2026-11-11/" rel="next">11 Kasım 2026 <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+<p class="lede">Uber, sorgu motorunu JVM’den C++’a taşırken hızdan çok operasyonel olgunluğun zor kısım olduğunu anlatıyor. Meta ise GPU’lar yeni yetenekler eklerken derleyicinin geride kalması sorununu yeni bir soyutlamayla çözüyor.</p></header>
+
+
+  <div class="layout">
+    <div class="layout-main">
+          <article class="story cover" id="4aa500fb3685">
+  <div class="meta">
+<span class="kicker">Günün kapağı</span>    <a class="badge" href="/kaynak/uber/"
+     style="--brand: #000000">Uber Engineering</a>
+
+  <span class="meta-item">10 Kasım 2026</span>
+<span class="meta-item">13 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h2 class="cover-title">
+    <a href="https://www.uber.com/blog/velox-at-uber/" rel="noopener nofollow" target="_blank">Hız kazancından önce operasyon işi: Uber, Presto’yu Velox üzerinde nasıl yeniden kurdu</a>
+  </h2>
+  <p class="original-title">Velox at Uber: Rebuilding Presto&#39;s® Execution Engine for Speed and Scale</p>
+
+  <div class="prose"><p>Uber’in Presto filosu her gün şirketin mühendislerinden, veri bilimcilerinden ve analistlerinden gelen yüz binlerce sorguyu cevaplıyor: onlarca cluster, binlerce host ve günde yüzlerce petabayt veri. Son iki yılda Presto ekibi bu filonun merkezindeki engine’i yeniden kurdu: Java’nın JVM tabanlı yürütmesi yerine, Meta’nın geliştirip açık kaynak yaptığı vektörize C++ yürütme motoru <strong>Velox</strong>’a taşıdı. Topluluğun <strong>Prestissimo</strong> dediği sonuç, aynı SQL’in aynı cluster’larda çok daha hızlı ve ucuz çalışması. Bugün Velox, Uber’deki uygun Presto trafiğinin yaklaşık yüzde 90’ını çalıştırıyor ve günde yaklaşık 100 petabayt veri işliyor; sorgu başarı oranı arttı, ortalama yürütme süresi yarıdan fazla düştü ve sorgu başına CPU tüketimi eski Java engine’e göre yaklaşık üçte iki azaldı.</p><p><strong>Neden Velox?</strong> Cluster’lar profillendiğinde CPU döngülerinin yüzde 90’ından fazlası yürütmenin tek bir aşamasında, diskten veri okuyup filtre uygulayan ve kolonları projekte eden operatörde harcanıyordu. JVM’in kutulanmış nesneleri, garbage collection’ı ve güvenilir biçimde SIMD’e vektörize edilemeyen bytecode’u ne kadar ayarlanırsa ayarlansın bu kadar veriyi verimli işlemeye uygun değildi. Aralık 2023’te yapılan ilk proof of concept’te, CPU bütçesine hükmeden scan ağırlıklı sorgularda 7 kata kadar CPU zamanı tasarrufu görüldü ve bu, yan proje olmaktan çıkarıp derin bir yatırıma dönüştürmeye yetti.</p><p><strong>Asıl zorluk performans değildi.</strong> Uber’in veri altyapısı çoğunlukla Go, Python ve Java üzerinde çalışıyor; C++’ın izi küçüktü. C++ için iç araçlar olgun değildi: build sistemleri, hata ayıklama akışları, CI entegrasyonu ve bağımlılık yönetimi hâlâ kurulacak şeylerdi. Yazının cümlesi: bunların hiçbiri Velox’un yürütme mantığıyla ilgili değildi, yeni türden bir süreci Uber ölçeğinde işletmenin operasyonel gerçeğiyle ilgiliydi ve projenin asıl ilk fazı buydu. Temel atılırken: <strong>observability</strong> için Prestissimo sürecine IBM ile geliştirilen bir önerinin üzerinden Prometheus entegre edildi (ana sürecin yanında küçük bir alt süreç prometheus-cpp ile metrikleri tamponluyor); <strong>bellek yönetimi</strong> başlı başına bir projeydi, çünkü native bir süreçte JVM’in garbage collector’ının normalde gizlediği hatalar affedilmiyor (Velox’un shared modda memory arbitrator’ı ve mmap allocator benimsendi). Trafik iki yönlendirme fazında geçirildi: ilk faz yüzde 0’dan yaklaşık yüzde 30’a, <strong>her sorgunun önce shadow test edilmesiyle</strong> (hem Java hem Velox’ta çalıştırıp sonuçları yan yana karşılaştırarak).</p><p><strong>Parquet uyumu.</strong> Uber’in data lake’inin çoğu Apache Parquet’te olduğundan uyumluluk zorunluydu ve ince hataların erken kaynağı oldu. Okuma tarafında Velox’un struct, array ve map gibi karmaşık tipler içindeki null değerlerle ilgili bazı durumlarda yanlış sorgu sonucu ürettiği bulunup düzeltildi; ekip bu hata kategorisini en ciddi sınıf olarak görüyor. Yazma tarafında Velox’un Parquet yazıcısı her yerde doğrudan yerine geçemedi: uçtan uca schema evolution’ı desteklemiyordu ve bazı zamanla ilgili tipler farklı kodlanıyordu; düzeltmeler upstream’e gönderiliyor.</p><p><strong>Ölçülen kazanç.</strong> İlk karşılaştırmalarda 1.000’den fazla benzersiz sorgu şeklini kapsayan 40.000’den fazla sorgu aynı kapasitede çalıştırıldı: Velox CPU zamanında 3,73 kat, geçen sürede 2,5 kat iyileşme verdi. Aynı iş yükü <strong>yüzde 30 daha az kapasiteyle</strong> çalıştırıldığında bile Java’nın tam kapasitesini 3,55 kat CPU ve 1,47 kat süre iyileşmesiyle geçti. Daha sonra 48 çekirdekli yeni bir makine konfigürasyonunu sertifikalamak için Performance Improvement Factor çalışması yapıldı: canlı production trafiği, trafik yansıtma aracı Modulator ile iki aynı boyutlu test cluster’ına (biri Java, biri Velox) gönderildi ve sorgular özgün gönderim zamanlamalarıyla yeniden oynatıldı. O dönem Velox yalnızca trafiğin yüzde 50-60’ına uygun olduğundan, iki cluster’ın adil bir iş yüküyle yargılanması için kaynak olarak yalnızca Velox’a uygun trafik seçildi. Geçen yıl içinde Velox destekli Presto cluster sayısı yaklaşık yirmi kat artıp bir cluster’dan ikiden fazla düzineye çıktı. Coğrafi fonksiyonlar Presto CPU’sunun yaklaşık yüzde 15’ini oluşturduğundan, geometri desteği upstream’e katkı olarak gönderildi ve <code>ST_Contains</code> gibi fonksiyonlar uygulandı.</p></div>
+
+  <div class="keypoints">
+    <h3 class="label">Öne çıkanlar</h3>
+    <ol>
+<li><span>Yeni bir runtime’a geçişte zor kısım hız değil, build, debug, metrik ve bellek yönetimi gibi operasyonel olgunluktur.</span></li><li><span>Her sorguyu önce eski ve yeni motorda çalıştırıp sonuçları karşılaştırmak (shadow testing), doğruluğu kanıtlar.</span></li><li><span>Karşılaştırmayı adil yapmak için iki tarafa aynı ve her ikisinin de desteklediği trafiği ver.</span></li><li><span>Yanlış sonuç hataları (karmaşık tiplerde null yönetimi gibi) hız kazancından önce gelen en ciddi hata sınıfıdır.</span></li><li><span>Önce profille: CPU’nun yüzde 90’ı tek bir aşamadaysa optimizasyon orada başlar.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-why">
+      <h3 class="label">Neden önemli?</h3>
+      <p>Büyük geçişler çoğunlukla ‘yeni teknoloji daha hızlı’ diye başlar ve ‘onu işletebilir miyiz’ diye uzar. Bu yazı, kazancın sayısını verirken kazancı mümkün kılan sıkıcı işi (araçlar, bellek, shadow test, uyumluluk) açıkça anlatıyor.</p>
+    </div>
+    <div class="callout callout-you">
+      <h3 class="label">Pratikte</h3>
+      <p>Bir sorgu ya da hesaplama motorunu değiştirmeyi düşünüyorsan (örneğin Pandas yerine Polars ya da DuckDB) aynı disiplini uygula. <strong>(1)</strong> Önce profille: zamanın çoğu hangi aşamada? <strong>(2)</strong> Eski ve yeni yolu aynı gerçek girdiyle çalıştırıp çıktıları karşılaştıran bir betik yaz (shadow test), sonucu sayılarla göster. <strong>(3)</strong> Null, boş ve uç değerlerle özel test yaz; yanlış sonuç hatalarının çoğu orada çıkar. <strong>(4)</strong> Geçişi yüzde 5, 30, 100 gibi aşamalarla yap ve her aşamada geri dönüş yolunu koru.</p>
+    </div>
+  </div>
+
+  <div class="terms">
+    <h3 class="label">Sözlük</h3>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">vectorized execution</span></dt>
+      <dd>Veriyi satır satır değil toplu bloklar hâlinde, SIMD gibi donanım yetenekleriyle işleme.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">shadow testing</span></dt>
+      <dd>Yeni sistemi gerçek trafikle, sonuçlarını kullanıcıya göstermeden eskisiyle yan yana çalıştırıp karşılaştırma.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">schema evolution</span></dt>
+      <dd>Bir tablonun şemasının zamanla verileri bozmadan değiştirilebilmesi.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">memory arbitrator</span></dt>
+      <dd>Sorgular arasında bellek paylaşımını ve sınırları yöneten bileşen.</dd>
+    </div>
+  </dl>
+
+  </div>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/presto/">#Presto</a></li>
+  <li><a href="/etiket/query-engine/">#query engine</a></li>
+  <li><a href="/etiket/performance/">#performance</a></li>
+  <li><a href="/etiket/migration/">#migration</a></li>
+</ul>
+
+  <a class="readmore" href="https://www.uber.com/blog/velox-at-uber/" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    <h2 class="subhead">Kısa kısa</h2>
+<article class="story brief" id="4571034e7879">
+  <div class="meta">
+    <a class="badge" href="/kaynak/meta/"
+     style="--brand: #0866FF">Meta Engineering</a>
+
+  <span class="meta-item">10 Kasım 2026</span>
+<span class="meta-item">16 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h3 class="brief-title">
+    <a href="https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/" rel="noopener nofollow" target="_blank">Thread değil, warp group: Meta’nın TLX ile GPU yeteneklerine derleyiciyi beklemeden erişmesi</a>
+  </h3>
+  <p class="original-title">How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale</p>
+  <div class="prose prose-sm"><p>Meta’da ML iş yükleri PyTorch merkezli bir yığında çalışıyor; model kodu graf yakalama, optimizasyon, derleme ve lowering’den geçip GPU kernel’lerine dönüşüyor. Production GPU kernel’lerinin büyük bir kısmı artık Triton ile yazılıyor ve kernel optimizasyonu yalnızca GPU uzmanlarının işi olmaktan çıktı. Sorun: modern GPU’lar (Hopper, Blackwell) hesaplamadan çok <strong>yürütme orkestrasyonuna</strong> önem veriyor: warp specialization, asenkron bellek hareketi (TMA), tensor memory ve cluster seviyesinde yürütme. Örneğin modern bir FlashAttention kernel’i bir warp group’u TMA transferleri için, diğerini tensor-core hesaplaması için ayırabilir. CUDA bunu ifade edebiliyor ama çok fazla mimariye özel kod gerektiriyor; Triton ise bu yapıları henüz doğal ifade edemiyor. Sonuç: her yeni donanım nesliyle bir ‘derleyici yetişme problemi’; programcılar ya derleyici desteğini bekliyor ya da giderek özelleşen implementasyonlara iniyor.</p><p>Meta’nın cevabı <strong>Triton Low-Level Extensions (TLX)</strong>: Triton’ın üretken programlama modelini koruyup GPU yürütmesi üzerinde açık kontrol veren bir uzantı. Yazının kavramsal katkısı ‘eksik ara soyutlama’: önemli yetenekler ne thread ne de blok granülaritesinde. CUDA’nın SIMT modeli çok ince (tam kontrol ama her yürütme ilişkisini elle yazmak gerekir), Triton’ın blok modeli ise çok kaba. Meta ara modele <strong>MIMW (Multiple Instructions, Multiple Warps)</strong> diyor ve warp group’u temel orkestrasyon birimi yapıyor. Yazıya göre TLX Meta’da AI eğitiminden büyük ölçekli LLM pretraining’e kadar production iş yüklerini çalıştırıyor ve RecSys eğitimi, RecSys inference ve LLM pretraining’de iyileşme gösterdi; NVIDIA ve AMD GPU’larında çalışıyor. Sayısal sonuçlar için orijinale bak.</p></div>
+
+  <div class="keypoints keypoints-sm">
+    <h4 class="label">Öne çıkanlar</h4>
+    <ol>
+<li><span>Donanım programlama modelinden hızlı gelişirse üretkenlik ile kontrol arasında bir boşluk açılır; bunu ara bir soyutlama kapatabilir.</span></li><li><span>Yüksek seviyeli bir dili terk etmek yerine, ona açık kontrol noktaları eklemek hem hız hem üretkenlik sağlar.</span></li><li><span>Doğru soyutlama seviyesi (thread değil, warp group) bazen sorunun asıl çözümüdür.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-you">
+      <h4 class="label">Pratikte</h4>
+      <p>GPU kernel yazmasan da kalıp tanıdık: yüksek seviyeli bir araç (ORM, DataFrame) çoğu işi çözer, ama kritik yolda bir ‘kaçış kapısı’ (raw SQL, <code>numpy</code> ya da derlenmiş bir uzantı) lazım olur. Önce profille, yalnızca en sıcak 1-2 yerde alt seviyeye in ve gerisini yüksek seviyede bırak.</p>
+    </div>
+  </div>
+
+  <details class="terms">
+    <summary class="label">Sözlük · 3 terim</summary>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">warp specialization</span></dt>
+      <dd>GPU’da farklı warp gruplarına farklı roller (veri taşıma, hesaplama) vermek.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">kernel</span></dt>
+      <dd>GPU üzerinde çalışan, paralel yürütülen hesaplama fonksiyonu.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">Triton</span></dt>
+      <dd>GPU kernel’lerini Python benzeri bir dille yazmayı sağlayan derleyici ve dil.</dd>
+    </div>
+  </dl>
+
+  </details>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/gpu/">#GPU</a></li>
+  <li><a href="/etiket/compiler/">#compiler</a></li>
+  <li><a href="/etiket/performance/">#performance</a></li>
+  <li><a href="/etiket/ml-infrastructure/">#ML infrastructure</a></li>
+</ul>
+
+  <a class="readmore" href="https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    </div>
+    <aside class="layout-aside" aria-label="Bu sayıda">
+  <div class="aside-block">
+    <h2 class="label">Bu sayıda</h2>
+    <ol class="toc" id="toc">
+      <li>
+        <a href="#4aa500fb3685">
+          <span class="toc-title">Hız kazancından önce operasyon işi: Uber, Presto’yu Velox üzerinde nasıl yeniden kurdu</span>
+          <span class="toc-meta">Uber Engineering · 13 dk</span>
+        </a>
+      </li>
+      <li>
+        <a href="#4571034e7879">
+          <span class="toc-title">Thread değil, warp group: Meta’nın TLX ile GPU yeteneklerine derleyiciyi beklemeden erişmesi</span>
+          <span class="toc-meta">Meta Engineering · 16 dk</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+  <div class="aside-block aside-facts">
+    <h2 class="label">Künye</h2>
+    <dl class="facts">
+      <div><dt>yazı</dt><dd>2</dd></div>
+      <div><dt>dk okuma</dt><dd>29</dd></div>
+      <div><dt>kaynak</dt><dd>2</dd></div>
+      <div><dt>terim</dt><dd>7</dd></div>
+    </dl>
+  </div>
+</aside>
+
+  </div>
+
+  <nav class="pager" aria-label="Sayılar arası gezinme">
+    <a class="pager-link pager-prev" href="/sayi/2026-11-09/" rel="prev">
+      <span class="pager-label">← Önceki sayı · 9 Kasım 2026</span>
+      <span class="pager-title">Çökerse de durdursun: OpenAI Control Room ile model iş yüklerini 35 saniyede durdurmak</span>
+    </a>
+    <a class="pager-link pager-next" href="/sayi/2026-11-11/" rel="next">
+      <span class="pager-label">Sonraki sayı · 11 Kasım 2026 →</span>
+      <span class="pager-title">Leader’ı beklemeden ilerleyen konsensüs: Cloudflare neden QuePaxa’yı seçti</span>
+    </a>
+  </nav>
+
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <p class="footer-brand">Eren&#39;in Mühendislik Gazetesi</p>
+      <p class="muted">
+        Dünyanın en iyi mühendislik ekiplerinin blog yazılarını derleyip
+        Türkçe özetleyen kişisel bir gazete. Özetler yeni mezun bir mühendisin
+        anlayacağı dilde yazılır; teknik terimlerin İngilizcesi korunur.
+      </p>
+      <p class="muted small num">
+        171 özet · 79 sayı ·
+        11 kaynak
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Kaynaklar</h3>
+      <ul class="footer-sources">
+        <li><a href="https://www.uber.com/blog/engineering/" rel="noopener nofollow" target="_blank">Uber Engineering</a></li>
+        <li><a href="https://netflixtechblog.com" rel="noopener nofollow" target="_blank">Netflix Tech Blog</a></li>
+        <li><a href="https://aws.amazon.com/blogs/architecture/" rel="noopener nofollow" target="_blank">AWS Architecture Blog</a></li>
+        <li><a href="https://blog.cloudflare.com" rel="noopener nofollow" target="_blank">Cloudflare Blog</a></li>
+        <li><a href="https://stripe.com/blog" rel="noopener nofollow" target="_blank">Stripe Engineering</a></li>
+        <li><a href="https://www.databricks.com/blog" rel="noopener nofollow" target="_blank">Databricks Engineering</a></li>
+        <li><a href="https://engineering.fb.com" rel="noopener nofollow" target="_blank">Meta Engineering</a></li>
+        <li><a href="https://openai.com/news/" rel="noopener nofollow" target="_blank">OpenAI Research</a></li>
+        <li><a href="https://www.anthropic.com/engineering" rel="noopener nofollow" target="_blank">Anthropic Engineering</a></li>
+        <li><a href="https://research.google/blog/" rel="noopener nofollow" target="_blank">Google Research</a></li>
+        <li><a href="https://cloud.google.com/blog/" rel="noopener nofollow" target="_blank">Google Cloud Blog</a></li>
+        <li><a href="https://devblogs.microsoft.com/engineering-at-microsoft/" rel="noopener nofollow" target="_blank">Microsoft Engineering</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Eren Ulutaş</h3>
+      <ul class="footer-links">
+        <li><a href="https://github.com/erenulutas0" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/eren-u-55918a2a0" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:eerenulutass@gmail.com">E-posta</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="muted small">
+      Tüm özetler kaynak makalelere bağlıdır; telif orijinal yazarlara aittir.
+      Bu site yalnızca özet ve yönlendirme sunar. © 2026 Eren Ulutaş.
+    </p>
+  </div>
+</footer>
+
+<script src="/static/app.js?v=eae14b0f" defer></script>
+</body>
+</html>

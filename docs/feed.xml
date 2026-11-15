@@ -6,6 +6,46 @@
     <description>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</description>
     <language>tr</language>
     <item>
+      <title>Leader’ı beklemeden ilerleyen konsensüs: Cloudflare neden QuePaxa’yı seçti</title>
+      <link>https://erenulutas.com/sayi/2026-11-11/#d8029d8e4141</link>
+      <guid isPermaLink="false">d8029d8e4141</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare, küresel internal control plane’ini yönetmek için tasarlanmış deneysel bir dağıtık konsensüs servisi olan Meerkat’i duyurdu. Meerkat, 2023’te Tennage ve Băsescu ve diğerleri tarafından yayımlanan QuePaxa adlı yeni bir konsensüs algoritmasıyla çalışıyor. Yaygın seçenekler (Raft, Multi-Paxos, Viewstamped Replication) iyi anlaşılmış ve olgun implementasyonları var; ama değişken gecikmeli ve bağlantılı geniş alan ağlarında, yani Meerkat’in çalıştığı internet ortamında zorlanıyorlar çünkü tek bir leader’ın ayakta ve tahmin edilebilir gecikmeli olmasına dayanıyorlar. Leader düşerse, yavaş</description>
+    </item>
+    <item>
+      <title>Bir birim hesaplama nerede en çok işe yarar? Meta’nın Intelligent Delivery sistemi</title>
+      <link>https://erenulutas.com/sayi/2026-11-11/#4051f05189e9</link>
+      <guid isPermaLink="false">4051f05189e9</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Meta Engineering</category>
+      <description>Reklam ranking modelleri, onları çalıştıracak donanımdan hızlı biçimde LLM ölçeğine doğru büyüyor ve hesaplama kaynağı sonlu. Meta’nın tespiti: fazladan bir birim hesaplamanın etkisi bazı isteklerde, modellerde ve çiplerde diğerlerinden daha büyük; asıl iş onu tüm sistem için en iyi sonucu verecek yere ayırmak. Intelligent Delivery, serving yığınında kaynakları sistem çapındaki optimuma doğru dağıtan ML güdümlü bir sistem. Meta’ya göre 2017’den 2026’nın ilk yarısına kadar model ve sistem ilerlemelerinin üzerine yaklaşık yüzde 10 ek ranking performansı getirmiş. Üç temel zorluk: hesaplamanın ma</description>
+    </item>
+    <item>
+      <title>Hız kazancından önce operasyon işi: Uber, Presto’yu Velox üzerinde nasıl yeniden kurdu</title>
+      <link>https://erenulutas.com/sayi/2026-11-10/#4aa500fb3685</link>
+      <guid isPermaLink="false">4aa500fb3685</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Uber’in Presto filosu her gün şirketin mühendislerinden, veri bilimcilerinden ve analistlerinden gelen yüz binlerce sorguyu cevaplıyor: onlarca cluster, binlerce host ve günde yüzlerce petabayt veri. Son iki yılda Presto ekibi bu filonun merkezindeki engine’i yeniden kurdu: Java’nın JVM tabanlı yürütmesi yerine, Meta’nın geliştirip açık kaynak yaptığı vektörize C++ yürütme motoru Velox’a taşıdı. Topluluğun Prestissimo dediği sonuç, aynı SQL’in aynı cluster’larda çok daha hızlı ve ucuz çalışması. Bugün Velox, Uber’deki uygun Presto trafiğinin yaklaşık yüzde 90’ını çalıştırıyor ve günde yaklaşık</description>
+    </item>
+    <item>
+      <title>Thread değil, warp group: Meta’nın TLX ile GPU yeteneklerine derleyiciyi beklemeden erişmesi</title>
+      <link>https://erenulutas.com/sayi/2026-11-10/#4571034e7879</link>
+      <guid isPermaLink="false">4571034e7879</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Meta Engineering</category>
+      <description>Meta’da ML iş yükleri PyTorch merkezli bir yığında çalışıyor; model kodu graf yakalama, optimizasyon, derleme ve lowering’den geçip GPU kernel’lerine dönüşüyor. Production GPU kernel’lerinin büyük bir kısmı artık Triton ile yazılıyor ve kernel optimizasyonu yalnızca GPU uzmanlarının işi olmaktan çıktı. Sorun: modern GPU’lar (Hopper, Blackwell) hesaplamadan çok yürütme orkestrasyonuna önem veriyor: warp specialization, asenkron bellek hareketi (TMA), tensor memory ve cluster seviyesinde yürütme. Örneğin modern bir FlashAttention kernel’i bir warp group’u TMA transferleri için, diğerini tensor-c</description>
+    </item>
+    <item>
+      <title>Çökerse de durdursun: OpenAI Control Room ile model iş yüklerini 35 saniyede durdurmak</title>
+      <link>https://erenulutas.com/sayi/2026-11-09/#f37b680abcf7</link>
+      <guid isPermaLink="false">f37b680abcf7</guid>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+      <category>OpenAI Research</category>
+      <description>Modeller güçlendikçe güvenlik ve emniyet riskleri büyüyor ve olası sorunları tespit etmek, gerektiğinde modelleri hızla durdurmak kritik hâle geliyor. OpenAI bunun için Control Room’u kurdu: araştırma altyapısındaki model iş yüklerini izleyen ve güvenlik sorunu çıkınca hızla durduran merkezî bir sistem. Eğitim ve evaluation için agentic sampling, veri işleme dahil her araştırma inference iş yükünü bağlıyor, misalignment monitoring sistemleriyle birlikte çalışıyor ve durdurma ya da duraklatma kararından sonra model çıktısını 35 saniye içinde kesiyor. Tasarım hedefi: diğer sistemler başarısız ol</description>
+    </item>
+    <item>
       <title>Yetkili ama yanlış: Uber’in agent güvenliği çerçevesinde provisioning, runtime enforcement ve sürekli doğrulama</title>
       <link>https://erenulutas.com/sayi/2026-11-06/#1f0f98aa2aeb</link>
       <guid isPermaLink="false">1f0f98aa2aeb</guid>
@@ -284,62 +324,6 @@
       <pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
       <category>Meta Engineering</category>
       <description>Meta, Facebook gruplarının derin sohbetleri için yeni bir uygulama olan Forum’u küçük bir ekiple sıfırdan yaptı ve geliştirme sürecine bir AI agent’ı katılımcı olarak aldı. Başarı ölçütü kod miktarı değil, doğrulanmış, üretime hazır sonuç: derlenen, testi geçen ve incelemeden sağ çıkan değişiklik. Fark: human-in-the-loop (mühendis her adımı yürütür, AI içinde yardım eder) yerine human-on-the-loop (agent planla, yaz, derle, test et, düzelt döngüsünü yürütür; mühendis hedefi koyar, izler, sapınca müdahale eder ve onaylar). Yazının uyarısı: doğrulama yoksa sorun kod yazmaktan, bitmiş gibi görünen</description>
-    </item>
-    <item>
-      <title>Konteyner boyutunu makine ayarlasın: Netflix’in otomatik küçültme sistemi ve kendi hatasından dersi</title>
-      <link>https://erenulutas.com/sayi/2026-10-14/#d74566c60131</link>
-      <guid isPermaLink="false">d74566c60131</guid>
-      <pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Stratum, Netflix’in kodlama, paketleme, denetleme ve kalite puanlama gibi medya işlerini yürüten serverless platformu; günde yüz binlerce konteyner yönetiyor. Fonksiyon sahipleri CPU, bellek, disk ve ağ sınırlarını YAML’la yazıyor. Pratikte yeni bir fonksiyonun yapılandırması başka bir fonksiyondan kopyalanıyor ya da en kötü senaryoya göre ayarlanıyor ve bir arıza çıkana kadar kimse dönüp bakmıyor. Altyapı ve codec’ler değiştikçe doğru değer sessizce kayıyor. Netflix ölçeğinde küçük bir fazlalık hızla çarpılıyor. Çözüm, çalışan konteynerleri insan olmadan güvenle küçülten Stratum Resource Tune</description>
-    </item>
-    <item>
-      <title>Soğuk veriyi diskte değil yedekte oku: Netflix TimeSeries’in tiered storage yolculuğu</title>
-      <link>https://erenulutas.com/sayi/2026-10-14/#a4fedcec0787</link>
-      <guid isPermaLink="false">a4fedcec0787</guid>
-      <pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Netflix’in TimeSeries Abstraction’ı, zamansal olay verisini yüksek hacimde saklayan ve sorgulayan platform; en büyük veri kümeleri artık birden çok petabayt. Düşük milisaniye gecikme için ayarlı sıcak depoda bu kadar veri tutmak pahalı. Oysa sorguların çoğu yakın olaylara gidiyor, eski veri yalnızca ara sıra denetim ve inceleme için gerekiyor. Hedef: yakın veriyi hızlı depoda, eskisini ucuz nesne depolamada tutmak ve API’yi değiştirmemek. Yazı iki çözümü sırayla anlatıyor. Çözüm 1: Kafka/Flink ile S3’e akıtma. Veri Cassandra’ya yazılırken eş zamanlı olarak S3’e de akıyor. Flink, olayları saat </description>
-    </item>
-    <item>
-      <title>Bir tabloyu silmeden önce maliyeti söyle: DynamoDB Bulk Executor’ı yazarken öğrenilenler</title>
-      <link>https://erenulutas.com/sayi/2026-10-13/#0f52f6bf973e</link>
-      <guid isPermaLink="false">0f52f6bf973e</guid>
-      <pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
-      <category>AWS Architecture Blog</category>
-      <description>Bulk Executor, bir DynamoDB tablosundaki çok sayıda ya da tüm öğeler üzerinde toplu işlem yapan açık kaynak bir araç: eski kayıtları silmek, iki tabloyu karşılaştırmak gibi. Yazının ikinci bölümü aracın nasıl yazıldığını, tasarım tercihlerini ve çarpılan duvarları anlatıyor. Üç gereksinim kararların çoğunu belirlemiş: komut yerel bir betik gibi hissettirmeli (anlık çıktı, ^C ile kesilebilmeli), yüzlerce paralel işçiye altyapı yönetmeden ölçeklenmeli ve yeni komut eklemek çerçeveye sıkı bağlı olmamalı. Neden AWS Glue? Paralel yürütmeyi Glue sürüyor: serverless, işi yüzlerce işçiye dağıtıyor ve </description>
-    </item>
-    <item>
-      <title>Milyonlarca küçük veritabanı: D1’in control plane neden sorgu yolunun dışında</title>
-      <link>https://erenulutas.com/sayi/2026-10-13/#6ec21beb693f</link>
-      <guid isPermaLink="false">6ec21beb693f</guid>
-      <pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Geleneksel mimari uygulama başına bir iki büyük veritabanı kümesi ve bir connection pool varsayar. Yapay zekâ destekli geliştirme platformları bu modeli ters çeviriyor: kullanıcı, uygulama, önizleme ortamı ya da tenant başına bir küçük veritabanı. Cloudflare D1 (SQLite tabanlı, serverless) buna uygun: her veritabanı bir SQLite Durable Object’i ile destekleniyor. 8 Ekim 2026 itibarıyla canlı veritabanı sayısı bir yılda 15, iki yılda 65 kat; günlük aktif veritabanı bir yılda 18 kat artmış. Yazının ana sorusu: milyonlarca veritabanını yöneten control plane’i, her sorguyu merkezi bir darboğazdan g</description>
-    </item>
-    <item>
-      <title>Canlı yayının altındaki protokolü değiştirmek: Instagram Live’da Media over QUIC</title>
-      <link>https://erenulutas.com/sayi/2026-10-12/#464a40458259</link>
-      <guid isPermaLink="false">464a40458259</guid>
-      <pubDate>Mon, 12 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Instagram Live artık iOS ve Android’de canlı video yüklemesi (ingest) için açık standart Media over QUIC (MoQ) kullanıyor. İnternet yıllar içinde her biri kendi sorununa göre biçimlenmiş bir protokol yığını biriktirdi: yükleme için RTMP, oynatma için HLS ve DASH, gerçek zamanlı aramalar için WebRTC. Meta’da canlı yayın başlatıp aynı uygulamada sesli arama yapan biri üç ayrı protokol yığınına dokunuyor; her birinin kendi sunucu altyapısı, izlemesi ve uzmanlığı var. MoQ’un vaadi, yükleme, dağıtım ve oynatma için tek bir taşıma katmanı. MoQ nasıl çalışır? IETF’te Meta, Google, Akamai, Cisco, Clou</description>
-    </item>
-    <item>
-      <title>Küresel olarak kıt, yerel olarak boşta: Meta atıl inference kapasitesini nasıl kullanıyor</title>
-      <link>https://erenulutas.com/sayi/2026-10-12/#edc939989dc9</link>
-      <guid isPermaLink="false">edc939989dc9</guid>
-      <pubDate>Mon, 12 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Inference filolarında bir paradoks var: kapasite küresel olarak kısıtlıyken yerel olarak anlamlı miktarda boşta kalabiliyor. Nedenleri tanıdık: filo tepe talebe göre kuruluyor ama trafik gün içinde değişiyor; donanım tedarik zincirinin takvimiyle, modeller ise başka bir takvimle geliyor. Meta bu boş cepleri ortak bir opportunistic capacity havuzunda toplayıp daha iyi reklam önerisine çeviriyor. Zorluk şu: bu kapasite ekiplere, bölgelere ve hızlandırıcı türlerine dağılmış ve çok kısa bir uyarıyla geri alınabiliyor. Sistem iki esneklik koluyla çalışıyor. Rank More Ads (RMA): sıralama aşamalarını</description>
-    </item>
-    <item>
-      <title>Logu yola çıkmadan süz: Logpush Transformers</title>
-      <link>https://erenulutas.com/sayi/2026-10-12/#ae4b5b752a8d</link>
-      <guid isPermaLink="false">ae4b5b752a8d</guid>
-      <pubDate>Mon, 12 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Ekipler Cloudflare loglarını SIEM’lere, analitik platformlarına ve nesne depolamaya aktarıyor. Loglar hedefe varmadan önce çoğu zaman sağlık kontrollerini çıkarmak, hassas alanları atmak ya da kayıtları yeniden biçimlendirmek gerekiyor ve bu, kurulup ölçeklenip izlenmesi gereken ayrı bir işleme servisi demek. Üstelik ekipler varır varmaz atacakları kayıtların aktarımı, alımı ve saklanması için de para ödüyor. Transformers bu işlemi aktarım hattının içine alıyor. Bir Transformer, belirli bir veri kümesi için yazılmış bir SQL sorgusu: kayıtları filtreliyor, hassas veriyi karartıyor ve alan ekley</description>
     </item>
   </channel>
 </rss>
