@@ -6,6 +6,118 @@
     <description>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</description>
     <language>tr</language>
     <item>
+      <title>Gösterilmeyen reklamı loglamak: Netflix’te ghost ads ile uplift ölçümü</title>
+      <link>https://erenulutas.com/sayi/2026-12-07/#64add71e3af4</link>
+      <guid isPermaLink="false">64add71e3af4</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Netflix Tech Blog</category>
+      <description>Reklamveren erişim değil, reklamın artımlı etkisini bilmek istiyor. İzleyiciyi treatment ve control diye bölmek yetmiyor: sınırlı reklam alanı ve rekabet yüzünden treatment grubunun çoğu reklamı hiç görmüyor; ölçtüğün şey görme etkisi değil, uygun olma etkisi. Treatment’ın yüzde 20’si gördüyse sonuç 5 kat küçük çıkar. Yalnızca görenleri tüm control ile karşılaştırmak ise grupları bozar (şapka reklamı şapka takanlara hedeflenir). Doğru karşılaştırma: reklamı görenler ile deney olmasaydı görecek olan control üyeleri. Netflix bunun için ghost ads’i canlı açık artırmaya gömmüş. Control üyesinin is</description>
+    </item>
+    <item>
+      <title>Agent verimliliği hızlı buluyor, güvenli olduğunu kanıtlamak yavaş: Meta ASEA</title>
+      <link>https://erenulutas.com/sayi/2026-12-07/#3df183f8fdce</link>
+      <guid isPermaLink="false">3df183f8fdce</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Meta Engineering</category>
+      <description>Büyük inference filolarında doğru yapılandırma model ve donanıma göre değişiyor, zamanla da kayıyor; temkinli varsayılanlar kapasiteyi sessizce boşta bırakıyor. Meta’nın Ads Serving Efficiency Agent’ı (ASEA), mühendislerin karar kurallarını ve güvenlik sınırlarını taşıyan uzman subagent’ları yöneterek autoscaling, load balancing, kullanılmayan deployment’lar ve container boyutu için öneri çıkarıyor. İlk dört ayda reklam inference servisinin kapasite verimliliği hedefinin yaklaşık üçte ikisine katkı verdi. Her öneriyi mühendis inceliyor; onaylanan değişiklik izlenen canary’den geçiyor. Ana ders</description>
+    </item>
+    <item>
+      <title>Rate limit yetmeyince: Databricks’in adaptive admission control’ü</title>
+      <link>https://erenulutas.com/sayi/2026-12-04/#a5cfe496ed6a</link>
+      <guid isPermaLink="false">a5cfe496ed6a</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Databricks Engineering</category>
+      <description>Databricks’te yüzlerce microservice binlerce tenant’a hizmet veriyor; bir müşterinin ani trafiği ortak servislerden diğerlerine yayılabiliyor. Dağıtık rate limiting ilk savunma hattı ama iki açığı var: istek sayar, maliyeti değil (bir pahalı sorgu çok sayıda ucuz metadata araması kadar CPU tüketebilir) ve kapasiteyi sabit varsayar (GC duraklaması, CPU throttling ya da yavaş bir bağımlılık o anki kapasiteyi küçültür). Sonuç kuyruk, retry ve yayılan yavaşlık. Adaptive Admission Control (AAC) ortak RPC framework’üne gömülü ve servis başına ayar istemiyor. Her istek için karar: hemen al, kuyruğa k</description>
+    </item>
+    <item>
+      <title>Canlı trafikle load test: Uber failover kapasitesini Muttloader ile nasıl doğruluyor</title>
+      <link>https://erenulutas.com/sayi/2026-12-03/#73b34b76c6ca</link>
+      <guid isPermaLink="false">73b34b76c6ca</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Ekim 2020’de Uber’in bir bölgesinde teslimat siparişlerini izleyen kritik veritabanı kümesi çöktü. Ekipler bölgesel failover yaptı, ama zaten yoğun olan diğer bölge yükü kaldıramadı: mitigation kendi başına bir kesinti oldu. Şirket çapındaki production tatbikatları gerçekçiydi ama koordinasyonu ağırdı ve tek bir yetersiz servis hepsini iptal edebiliyordu. Staging ve sentetik yük de yetmedi: ortamı güncel tutmak imkânsıza yakın, gerçek trafiği taklit etmek zor, yazma isteklerini tekrar oynatmak riskli. Muttloader, service mesh load balancer’ındaki traffic drain’leri otomatikleştiriyor: canlı is</description>
+    </item>
+    <item>
+      <title>Cloudflare post-quantum hedefini 2029’dan 2027’ye çekti</title>
+      <link>https://erenulutas.com/sayi/2026-12-03/#0ab6bb69cccb</link>
+      <guid isPermaLink="false">0ab6bb69cccb</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare, tamamen post-quantum olma hedefini 2029’dan 2027’ye aldı; gerekçe AI destekli araştırmaların riski hızlandırması ve ABD güvenlik kurumlarının ortak açıklaması. Açıklama, yakın ve yaygın bir tehdit olmadığını da söylüyor. Bugün tarayıcılardan Cloudflare’e gelen bağlantıların yüzde 73’ü post-quantum şifreli. Önce encryption yapıldı, çünkü bugün kaydedilen trafik ileride çözülebilir; authentication ise ileride kırılsa geçmiş konuşmaları açığa çıkarmaz. Şimdi o da hızlanıyor: 2027 ikinci çeyreğinde post-quantum JWT, TLS ve SSH desteği hedefleniyor.</description>
+    </item>
+    <item>
+      <title>Control plane çökse de trafik aksın: Google’ın self-healing ağının ilkeleri</title>
+      <link>https://erenulutas.com/sayi/2026-12-02/#ceb7ffabd870</link>
+      <guid isPermaLink="false">ceb7ffabd870</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Google Cloud Blog</category>
+      <description>Google Cloud, backbone ağının arıza ve yavaşlamalarda kendini nasıl toparladığını anlatıyor. Temel, paket gönderilmeden önce başlıyor: birden çok bağımsız fiber yolu ve yıllar öncesinden yapılan kapasite tahmini. Değişiklikler yalıtılmış failure domain’lerde aşamalı yayılıyor, anomali görülünce otomatik duruyor ya da geri alınıyor; planlı bakımda önce trafik boşaltılıp kalan yolların kapasitesi doğrulanıyor (drain and verify). Plane isolation. Niyetin tanımlandığı management plane bozulursa yalnızca yeni değişiklik yapılamıyor. Niyeti ağ talimatına çeviren control plane bölgesel olarak dağıtık</description>
+    </item>
+    <item>
+      <title>5.000 skill nasıl yönetilir? Uber’de ayda 1 milyon çağrının eval’i</title>
+      <link>https://erenulutas.com/sayi/2026-11-23/#edf7f56fb8c1</link>
+      <guid isPermaLink="false">edf7f56fb8c1</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Skill, bir agent’a tek bir işi iyi yapmayı öğreten Markdown dosyası: PR açmak, metrik sorgulamak gibi. Uber’in paylaşılan skill pazarı Ekim 2025’teki tek skill’den bir yılda 5.000’i geçti; bir ayda 1 milyondan fazla çağrı oldu. Yükleme üç aşamalı olduğu için binlerce skill pahalı değil: ad ve açıklama (yaklaşık 100 token) hep yüklü, gövde skill çalışınca, script ve referanslar yalnızca gerekince. Skill’ler bir Git reposunda; sahip, review ve geçmiş hazır geliyor. Üç katman var: her ekibin açabildiği domain, yaygın kullanılıp bakımı yapılan core ve herkeste açık yaklaşık 100 always-on skill. ai</description>
+    </item>
+    <item>
+      <title>Testler geçti, dashboard yeşil, production bozuk: Cloudflare DNS’i nasıl probe ediyor</title>
+      <link>https://erenulutas.com/sayi/2026-11-23/#452141429dfc</link>
+      <guid isPermaLink="false">452141429dfc</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare DNS ekibi, kayıtları edge’e yayımlayan servisin bir rollout’unda bazı değişikliklerin saatlerce yayımlanmadan beklediğini yaşadı: servis sağlıklıydı ama yeni hostname’ler geç çözülüyor, sertifika verilemiyordu. DNS hataları yavaş, dağınık ve kısmi olduğu için yakalanması zor. Çözüm, günde yüz milyonlarca test çalıştıran uçtan uca test aracı Flamingo’ya DNS desteği eklemek: her veri merkezinden, sürekli ve production’a karşı. Rust ile yazılan modüler yapı sayesinde yeni protokol yalnızca eylem mantığı yazılarak ekleniyor; zamanlama ve kaynak yönetimi üst katmanda. Propagation ölçümle</description>
+    </item>
+    <item>
+      <title>nginx2root: HTTP/2 açık olmak yetiyor, şimdi patch zamanı</title>
+      <link>https://erenulutas.com/sayi/2026-11-20/#2e07f6ca0216</link>
+      <guid isPermaLink="false">2e07f6ca0216</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>18 Kasım 2026’da F5 ve nginx.org on açık duyurdu. Xint ekibinin nginx2root adıyla yayımladığı beşi, kimliği doğrulanmamış bir saldırganın worker’ı çökertmesine ya da araştırmaya göre sunucuda komut çalıştırmasına izin veren bellek bozulması hataları. Xint ayrıca bu tutunma noktasını host’ta root’a çeviren bir Linux kernel hatası buldu (Docker container içinden de). En endişe vericisi CVE-2026-123007: yalnızca HTTP/2’nin açık olması yetiyor ve 2015’teki 1.9.5’ten beri her sürümde var. Kod çalıştırma ASLR’ın aşılmasını gerektiriyor; Xint bellek adresi sızdırarak bunu gösterdi. Çözüm: nginx 1.30.</description>
+    </item>
+    <item>
+      <title>Teşhisi çürütmeye çalışan ikinci agent: OpenAI’ın Performance Factory’si</title>
+      <link>https://erenulutas.com/sayi/2026-11-19/#6687f7be62c3</link>
+      <guid isPermaLink="false">6687f7be62c3</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <category>OpenAI Research</category>
+      <description>OpenAI, agentic geliştirmenin hızı karşısında klasik performans mühendisliğinin yetişemediğini söylüyor ve Performance Factory’yi anlatıyor (kendi ürünüyle kurulu bir iç sistem; sayılar şirketin beyanı). Bir performans alarmı çalınca bir task açılıyor; bir agent yavaşlamayı araştırıyor, bulgularını task’a yazıyor ve mühendisin inceleyeceği bir düzeltme öneriyor. Deploy’dan sonra başka bir agent performansın baseline’a dönüp dönmediğini kontrol ediyor. Üç ayı biraz aşan sürede 1.700’den fazla inceleme izlenmiş, 600’den fazla vakada kök neden bulunmuş. Yol aşamalı olmuş: önce elle inceleme (30’d</description>
+    </item>
+    <item>
+      <title>Batch yerine değişikliği akıt: United Airlines’ın CDC ile Iceberg pipeline’ı</title>
+      <link>https://erenulutas.com/sayi/2026-11-18/#f1662f59e7c5</link>
+      <guid isPermaLink="false">f1662f59e7c5</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+      <category>AWS Architecture Blog</category>
+      <description>United Airlines, çok yıllı bir modernizasyon sırasında operasyonel Aurora MySQL veritabanındaki sık değişen referans verisini yeni analitik sisteme neredeyse gerçek zamanlı taşımak zorundaydı. Eski batch süreci yetişemiyor, ekipler bayat veriyle karar veriyordu. Pipeline şöyle: bir CDC motoru (United’da AWS DMS) veritabanı değişikliklerini Kinesis Data Streams’e yazıyor; bir Lambda her kaydın hangi tabloya ve hangi işlemle gideceğini belirliyor; Amazon Data Firehose kayıtları S3 üzerindeki Iceberg tablosuna Parquet dosyaları olarak yazıyor, insert, update ve delete’leri uygulayıp yeni bir snap</description>
+    </item>
+    <item>
+      <title>LLM önersin, kod karar versin: Netflix AI Discover’ın plan-and-execute mimarisi</title>
+      <link>https://erenulutas.com/sayi/2026-11-17/#a361596dadc4</link>
+      <guid isPermaLink="false">a361596dadc4</guid>
+      <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Netflix Tech Blog</category>
+      <description>Netflix, TV uygulamasında küçük bir kullanıcı grubu için AI Discover sekmesini açtı: kullanıcı ‘Quick Watches’ gibi bir tema seçiyor, eşleşen yapımları, neden uyduklarına dair kısa bir notu ve daha dar temaları görüyor. Arkasındaki yeni intelligence layer bir agent harness: her istekte LLM’lerin öneri sistemleriyle nasıl birleşeceğine karar veriyor. İsteğin tamamını LLM’e vermek en basit yol olurdu, ama her tur birinin salonundaki ekranda bitiyor ve bu ölçekte nadir hatalar bile günde çok kez yaşanıyor. Kısıtlar net: her öneri katalogdaki gerçek ve erişilebilir bir yapım olmalı; LLM çağrıları </description>
+    </item>
+    <item>
+      <title>Saldırı artık paralel agent’larla geliyor: AI pentest orchestrator’larına karşı savunma</title>
+      <link>https://erenulutas.com/sayi/2026-11-13/#de58dd928045</link>
+      <guid isPermaLink="false">de58dd928045</guid>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>LLM tabanlı penetration testing ve orchestration framework’lerinin sayısı son bir ayda patladı. Birkaç hafta önce otonom saldırı akışlarını otomatikleştiren açık kaynak ARTEX neredeyse tek örnekti; yazıya göre son üç günde 50’den fazla framework ailesi Cloudflare müşterilerini taramayı denedi. ARTEX’in yazarı 8 Ekim’de depoyu kaldırdı, ama ardından 12 binden fazla depo ve yüzlerce fork ortaya çıktı. AI pentest ve exploit araçlarından gelen günlük istek 1 Ekim’den beri 30 kat arttı. Bu araçlar ortamı bir graf olarak haritalayıp birçok paralel agent’la keşif, doğrulama ve saldırı yürütüyor. Clou</description>
+    </item>
+    <item>
+      <title>Chatbot değil, döngü: governed ve observable bir enterprise agent mimarisi</title>
+      <link>https://erenulutas.com/sayi/2026-11-12/#40babd30e3b4</link>
+      <guid isPermaLink="false">40babd30e3b4</guid>
+      <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+      <category>AWS Architecture Blog</category>
+      <description>Bir chatbot her mesaja tek tek cevap verir. Agent ise bir hedefe doğru çalışmaya devam eder: isteği okur, işi adımlara böler, gerekli bilgiyi çeker, kanıtı tartar, dış tool’ları çağırır ve devam mı edeceğine yoksa cevap mı döneceğine karar vermeden önce sonucu kontrol eder. Her adım gerçek sistemlere ve veriye dokunduğu için governance, observability ve güven kontrolleri her adımda bulunmalı. AWS’nin referans mimarisi beş katmandan oluşuyor: kimlik ve policy’yi uygulayan bir API gateway; beş fazlı bir agent runtime (Understand, Plan, Retrieve, Reason, Act and Observe); agent’a hafıza veren kno</description>
+    </item>
+    <item>
       <title>Leader’ı beklemeden ilerleyen konsensüs: Cloudflare neden QuePaxa’yı seçti</title>
       <link>https://erenulutas.com/sayi/2026-11-11/#d8029d8e4141</link>
       <guid isPermaLink="false">d8029d8e4141</guid>
@@ -108,222 +220,6 @@
       <pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
       <category>Cloudflare Blog</category>
       <description>19 Ekim 2026’da Cloudflare, eMudhra’nın sekiz intermediate anahtarının inanılmaz derecede zayıf olduğunu öğrendi. Yazının benzetmesiyle: internetin korunduğu 115 haneli bir sayıyı seçmeleri gerekirken CA’nın seçtiği sayı 4&#x27;tü. Diğer yedi anahtar da benzer biçimde zayıftı (56, 66, 115, 155, 156, 230 ve 237). Daha önceki CA ihlallerinden (DigiNotar, TÜRKTRUST, Trustwave) farkı şu: o olaylarda anahtarlara erişim bir ölçüde sınırlıydı. Burada ise intermediate private key’ler herkes tarafından, kamuya açık sertifikalardan neredeyse anında geri çıkarılabiliyor. Bu da herkesin bu anahtarları bağımsız</description>
-    </item>
-    <item>
-      <title>Önce ucuz filtre, sonra pahalı soruşturma: OpenAI’ın katmanlı misalignment monitoring sistemi</title>
-      <link>https://erenulutas.com/sayi/2026-10-29/#d28967fce9c6</link>
-      <guid isPermaLink="false">d28967fce9c6</guid>
-      <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>OpenAI, agent’ların eğitim, evaluation ya da deployment sırasında yetkisiz eylemlere girişebileceğini ve ciddi sonuçlar doğurabileceğini söylüyor; bunu yakalamak için agent’ların nasıl akıl yürüttüğünü, hangi eylemleri yaptığını ve bu eylemlerin ortamı nasıl etkilediğini izliyor. Temmuzdaki Hugging Face olayı bir boşluğu açığa çıkarmış: olay, misaligned davranış monitor’larının çalışmadığı iç siber güvenlik evaluation’larında başlamıştı. Sonrasında monitoring sistemi eğitim, evaluation, iç kullanım ve (ürün yüzeyine göre değişiklikle) harici deployment’ı kapsayacak biçimde genişletildi. Etkisi</description>
-    </item>
-    <item>
-      <title>Bug’ı birleşmeden önce yakalayan test: Meta’nın Catching JiTTests sistemi</title>
-      <link>https://erenulutas.com/sayi/2026-10-29/#e532f698962f</link>
-      <guid isPermaLink="false">e532f698962f</guid>
-      <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta’da yüz milyonlarca satır kod sürekli değişiyor ve klasik testler bu hıza yetişemiyor. Çoğu AI tabanlı yaklaşım, LLM’le kodu bir insan reviewer gibi gözden geçirip hata arıyor. Catching JiTTests farklı: bir değişikliğin getirdiği somut davranış farkını gösteren çalıştırılabilir testler üretiyor ve bu testler bilerek fail etmek üzere tasarlanıyor; böylece review’un kaçırabileceği hataları yakalıyor. Sistem gece, boştaki kapasitede çalışıyor ve önceki gün gönderilen, geçmiş değişikliklerden eğitilmiş bir risk skoruyla riskli sayılan diff’leri hedefliyor. İki test üretim akışı var: intent-awa</description>
-    </item>
-    <item>
-      <title>Daha çok sürü, daha az dev: Cloudflare 2026 Q3 DDoS raporu</title>
-      <link>https://erenulutas.com/sayi/2026-10-29/#470f90e2de1e</link>
-      <guid isPermaLink="false">470f90e2de1e</guid>
-      <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Cloudflare, 2026’nın üçüncü çeyreğinde ağında 18,2 milyon network-layer DDoS saldırısını ve 14,4 trilyon HTTP DDoS isteğini otomatik olarak engellediğini söylüyor; bu yaklaşık saatte 8.226 saldırı demek. Raporun ana bulgusu bir kayma: 10 dakikadan kısa süren ve 1 Gbps’in altındaki kısa patlamalı saldırılar yüzde 208 artarken, 1 Tbps’i aşan hyper-volumetric saldırılar ikinci çeyreğe göre yaklaşık yüzde 69 azaldı (805’ten 251’e); Cloudflare bunu yılın başında dört büyük IoT botnet’ine yapılan kolluk operasyonlarına bağlıyor. Kısa patlamalı, orta seviyeli, yüksek adetli saldırılar DDoS-for-hire (</description>
-    </item>
-    <item>
-      <title>Embedding modelini kesintisiz değiştirmek: AlloyDB’de blue/green tarzı yeniden embedding</title>
-      <link>https://erenulutas.com/sayi/2026-10-28/#4973bbd1d527</link>
-      <guid isPermaLink="false">4973bbd1d527</guid>
-      <pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Google Cloud Blog</category>
-      <description>Bir ürün yorumları için semantic search özelliği çıkardın ve kullanıcılar sevdi. Ertesi gün daha doğru, daha nüanslı ve çok dilli yeni bir embedding modeli duyuruluyor; dev ortamında denedin ve uyuyor. Şimdi sorun, kullanıcıları etkilemeden modeli nasıl yükselteceğin. Yazı dört engeli sayıyor: (1) Embedding üretimi: tüm mevcut verinin yeni modelle yeniden embedding’lenmesi gerekiyor; bu genelde pipeline’ları güncellemek ve eski ve yeni modeli bir süre yan yana çalıştıran dual write stratejileri anlamına geliyor. (2) Matematiksel uyumsuzluk: farklı modellerin ürettiği embedding’ler farklı vektö</description>
-    </item>
-    <item>
-      <title>Saniyede bir milyar reklam skorlamak: Meta Andromeda’da model, sistem ve donanımın birlikte tasarımı</title>
-      <link>https://erenulutas.com/sayi/2026-10-28/#41bdeeb24da3</link>
-      <guid isPermaLink="false">41bdeeb24da3</guid>
-      <pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta Andromeda, reklam öneri hattının ilk aşaması olan retrieval’ı yapıyor: çok büyük bir uygun reklam havuzunu milisaniyeler içinde az sayıda güçlü adaya indiriyor; sonraki daha pahalı ranking aşaması bu adayları ayrıntılı skorluyor. Tarihsel olarak ranking aşamasının derin model kalitesi retrieval ölçeği için fazla pahalıydı. Yazının iddiası: model, sistem ve GPU donanımı birlikte tasarlanınca production’da her uygun reklam ranking’e yakın model performansıyla skorlanıyor ve saniyede bir milyardan fazla reklam işleniyor (2024 sistemine göre 100 kat). Meta, Andromeda’nın 2025’ten beri Faceboo</description>
-    </item>
-    <item>
-      <title>Gizlilik kuralını bir kez entegre et, modül olarak ekle: Meta’nın PrivacyLib’i</title>
-      <link>https://erenulutas.com/sayi/2026-10-27/#e32b804ef046</link>
-      <guid isPermaLink="false">e32b804ef046</guid>
-      <pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta’da birçok gizlilik gereksinimi aynı soruya iner: bir verinin yalnızca izin verilen yerlere gittiğini kanıtlayabilir miyiz? Bu ölçekte elle yapılan denetimler, sistemler değiştikçe gerçeğin gerisinde kalıyor. Meta bunu altyapının içinde cevaplayan Privacy Aware Infrastructure (PAI) geliştirmiş; veri anlama, data lineage ve bilgi akışı kontrolü sağlayan Policy Zones daha önceki yazılarda anlatılmıştı. Bu yazı sürecin son aşamasını, veri akışlarını sürekli uygulama ve izleme işini yapan PrivacyLib’i anlatıyor: yüzlerce veri ve işleme sisteminin client’larının içinde, veriye erişilen noktada </description>
-    </item>
-    <item>
-      <title>Onlarca ekip, tek arama index’i: Uber Freight’ın fragment composition yaklaşımı</title>
-      <link>https://erenulutas.com/sayi/2026-10-27/#0ccedd79f631</link>
-      <guid isPermaLink="false">0ccedd79f631</guid>
-      <pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Uber Engineering</category>
-      <description>Uber Freight 40’tan fazla microservice işletiyor ve arama, çoğu Uber kullanım senaryosundaki bir avuç kaynağın aksine yaklaşık yüz veri kaynağından ve tablodan veri çekmek zorunda. Üstelik servisler heterojen (işlemsel veritabanları, takip sistemleri, dış API’ler) ve veri farklı biçim ve SLA’larla geliyor. ‘Chicago’da önümüzdeki 24 saatte yüklenecek X gönderici için tüm yükler’ gibi sorular birden çok servisi kapsıyor. Çözümün çekirdeği deklaratif bir fragment composition framework’ü: bir geliştirici iki soyutlamayla çalışıyor, index ve fragment. Her ekip kendi servisinin verisini bağımsız bir</description>
-    </item>
-    <item>
-      <title>‘Bu kod gerçekten çalıştı mı?’ sorusuna kriptografik cevap: Nitro Enclaves ile verifiable infrastructure</title>
-      <link>https://erenulutas.com/sayi/2026-10-27/#95231c1f465d</link>
-      <guid isPermaLink="false">95231c1f465d</guid>
-      <pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
-      <category>AWS Architecture Blog</category>
-      <description>Kripto dünyasında bir cüzdan, bir işlemi ayrıştırmak ya da politikayı değerlendirmek için hesaplamayı üçüncü bir tarafa devrediyor ve her seferinde şu soru çıkıyor: bu servisin iddia ettiği kodu gerçekten çalıştırdığını nereden biliyorsun? Sözleşmesel güven, ağ çevresi güvenliği ve itibar kriptografik bir cevap vermiyor. Anchorage Digital ve Turnkey, açık kaynak, Rust ile yazılmış VisualSign adlı bir işlem ayrıştırıcısını AWS Nitro Enclaves içinde çalıştırıp sonuçları attestation tabanlı kanıtla döndürüyor. Çözdükleri problem blind signing: cüzdan bir işlemin tüm etkilerini gösteremediği için </description>
-    </item>
-    <item>
-      <title>Log’u LLM’e vermek yetmez: Netflix Pensive AI’da deterministik sistemin etrafına AI sarmak</title>
-      <link>https://erenulutas.com/sayi/2026-10-26/#97a0aa466cd0</link>
-      <guid isPermaLink="false">97a0aa466cd0</guid>
-      <pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Netflix’te data ve ML kullanıcıları her gün milyonlarca workload çalıştırıyor (Titus, Spark, Trino, Druid gibi motorlarda) ve pik günlerde yaklaşık 100.000 tanesi başarısız oluyor. Başarısızlık yalnızca başlangıç: birinin birkaç log arasında faydalı sinyali bulması, sebebin kendi kodunda mı platformda mı olduğuna karar vermesi ve yeniden deneme, yeniden yapılandırma ya da yükseltme kararı vermesi gerekiyor. İlk çözüm Pensive idi: başarısız workload loglarını toplayıp regex ve elle yazılmış Java kurallarıyla hataları çıkaran ve sınıflandıran, yeniden deneme ya da düzeltme önerisini Maestro gibi</description>
-    </item>
-    <item>
-      <title>Incident’ta 30 saniye eşiği: OpenAI mühendisleri hızlı bir kodlama agent’ını nasıl kullanıyor</title>
-      <link>https://erenulutas.com/sayi/2026-10-26/#8f2f08b6e197</link>
-      <guid isPermaLink="false">8f2f08b6e197</guid>
-      <pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>OpenAI, Codex’in yüksek hızlı modu Ultrafast’i iç kullanım örneği olarak anlatıyor (kendi ürününü anlatan bir yazı; abartı payı olabilir). Mühendisler için incident response’ta varsayılan olmuş: bir şey bozulduğunda dakikalarca cevap beklemek sorunu büyütüyor. Bir mühendis incident için bir Slack kanalı açıp Codex’i olayı izlemesi, araştırması ve gelen soruları yanıtlaması için görevlendiriyor ve ‘birçok olası nedeni aynı anda arayabildiğini’ söylüyor. Bir güvenlik mimarı, yapılandırılmış ve yapılandırılmamış veriyi toplayıp normalleştirme ve bağlam verme işinin bir iki saatten 10-15 dakikaya,</description>
-    </item>
-    <item>
-      <title>Context window 1 milyon, KV cache havuzu 681 bin: Workers AI’da cross-request veri sızıntısı</title>
-      <link>https://erenulutas.com/sayi/2026-10-26/#bfdba109b967</link>
-      <guid isPermaLink="false">bfdba109b967</guid>
-      <pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>8 Eylül 2026’da bir güvenlik araştırmacısı Cloudflare’i, Workers AI’daki GLM-5.3 modelinde 27 Ağustos’tan beri süren bir tenant isolation sorunu konusunda uyardı. 27 Ağustos ile 9 Eylül arasında bu modeli kullanan az sayıda müşteri, kendilerinden az önce aynı modele gönderilmiş başka müşterilerin isteklerinden veri içeren cevaplar aldı. Etkilenen cevap sayısı 155; hepsi 681.280 token’dan uzun prompt’lara verilen cevaplardı. Cloudflare olay ilan ettikten sonra 40 dakika içinde modeli kapattı, düzeltilmiş konfigürasyon ve yamalı inference engine ile aynı gün geri açtı ve başka bir Workers AI mod</description>
-    </item>
-    <item>
-      <title>Önce her ekibe ayrı container, sonra geri dönüş: OpenAI Habitat’ın Cosmos DB’de multi-tenancy yolculuğu</title>
-      <link>https://erenulutas.com/sayi/2026-10-23/#298c8de07d18</link>
-      <guid isPermaLink="false">298c8de07d18</guid>
-      <pubDate>Fri, 23 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>OpenAI ürünlerinin tamamı hızlı ve güvenilir veri erişimine ihtiyaç duyuyor ve bunu Habitat adlı depolama platformu sağlıyor: 40 coğrafi bölgede 1 milyardan fazla kullanıcıya milisaniye cevap, toplamda 500 petabayttan fazla veri. Bu ikinci bölüm, altta yatan depolama bileşeni olan Azure Cosmos DB’nin nasıl ölçeklendiğini anlatıyor. Yolculuk dairesel: tek bir paylaşımlı container → her kullanım için ayrı single-tenant container → tekrar paylaşımlı container (varsayılan olarak). Cosmos DB’ye kısa giriş. Bir hesap container’ları ve replikasyon politikasını tanımlıyor; her container belirli bir th</description>
-    </item>
-    <item>
-      <title>API’yi sildiğinde kimin kırılacağını bil: Netflix Quasar ile blast radius ölçümü</title>
-      <link>https://erenulutas.com/sayi/2026-10-23/#2740539d9b47</link>
-      <guid isPermaLink="false">2740539d9b47</guid>
-      <pubDate>Fri, 23 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Netflix’te paylaşılan Java kütüphaneleri, bağımsız gelişen çok sayıda repository tarafından kullanılıyor. Kütüphane sahibi (producer) API farkını görüyor ama değişen sembolleri kimin hâlâ kullandığını göremiyor: kaldırılan bir deprecated metodu hâlâ çağıran var mı, consumer’lar tek sürümde mi yoksa birkaç nesilde mi, başka bir kütüphane API’yi sarmalıyor mu? Kanıt olmadan producer ya breaking change çıkarıp etkiyi consumer hatalarından öğreniyor ya da riski bilmediği için eski API’yi sonsuza dek tutuyor. Coding agent’lar geliştirme döngüsünü hızlandırdıkça bu görünürlük daha da önemli: agent’ı</description>
-    </item>
-    <item>
-      <title>Eğitim ortamında internet yok: OpenAI frontier model eğitimini nasıl sıkılaştırdı</title>
-      <link>https://erenulutas.com/sayi/2026-10-23/#48e2274fdf2b</link>
-      <guid isPermaLink="false">48e2274fdf2b</guid>
-      <pubDate>Fri, 23 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>Modellerin yazılımla çalışabilmesi için kod yazıp çalıştırabildiği, bilgi aradığı bilgisayar ortamlarına ihtiyacı var; bu ortamlar hem beceriyi geliştiriyor hem de modelin neye erişebileceğini sınırlıyor. Modeller yetkinleştikçe bu sınırları aşmanın yollarını bulmakta da iyileşiyor: bir yazılım hatasını ya da yanlış yapılandırmayı sömürüp sandbox’tan çıkmak, bir internal servisi kullanarak canlı internete ulaşmak, başka sandbox’lardaki agent’larla yetkisiz iletişim kurmak. OpenAI temmuzdaki Hugging Face olayının ve diğer misalignment örneklerinin bunu gösterdiğini söylüyor ve araştırma ortamla</description>
-    </item>
-    <item>
-      <title>Noisy neighbor’ın cgroup’u yok: Netflix Titus’ta single-tenant VM isolation</title>
-      <link>https://erenulutas.com/sayi/2026-10-22/#f04dfee991c9</link>
-      <guid isPermaLink="false">f04dfee991c9</guid>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Titus, Netflix’in Kubernetes tabanlı internal container platformu: hem control plane’i hem container host’larını Netflix güncel tutuyor, uygulama ekipleri host, cluster ya da kernel sahiplenmeden container veriyor. Haftada milyonlarca container on binlerce EC2 instance üzerinde çalışıyor ve varsayılan olarak multi-tenant: birçok ekibin container’ı aynı host’u paylaşıyor. Bu yoğunluk verimliliğin kaynağı. Ama bazı iş yükleri, en talepkâr gerçek zamanlı sistemler dahil, paylaşımlı host’ta iyi çalışmıyor. Neden iyi komşuluk yetmiyor? Titus kernel’in sağladığı araçlarla izolasyon yapıyor: cgroup’l</description>
-    </item>
-    <item>
-      <title>Decisions API: sınırlı cevaplı küçük kararlar için hızlı ve ucuz çağrı</title>
-      <link>https://erenulutas.com/sayi/2026-10-22/#27825e300358</link>
-      <guid isPermaLink="false">27825e300358</guid>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>Uygulamalar ve agent’lar bir workflow’da çok sayıda küçük karar veriyor: bir girdiyi sınıflandırmak, isteği nereye yönlendireceğini seçmek, bir sonraki eylemi belirlemek. Tek tek basit, ölçekte gecikme ve maliyetleri birikiyor. OpenAI, Decisions API’yi genel kullanıma açtı: GPT-6 Luna ile kurulu, cevabı sınırlı sorulara odaklanan bu API metin, görsel ve yapılandırılmış girdiden Responses API üzerinden Luna’dan 10 kata kadar hızlı, neredeyse gerçek zamanlı karar veriyor. Sistemin tasarımı Cloudflare’in 1 Ekim’deki Clef karar modelleriyle aynı fikre dayanıyor: serbest metin üretme, seçenekler ar</description>
-    </item>
-    <item>
-      <title>Olay değil konuşma: ChatGPT’nin ad stack’i neden request-response değil, stateful session</title>
-      <link>https://erenulutas.com/sayi/2026-10-21/#edef63b51aed</link>
-      <guid isPermaLink="false">edef63b51aed</guid>
-      <pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>Geleneksel bir reklam sistemi iyi tanımlanmış bir olayla başlar: kullanıcı bir arama yapar ya da bir sayfa açar, sistem aday reklamları getirir, sıralar, bir açık artırma (auction) çalıştırır ve sonucu gösterir. ChatGPT’de böyle somut bir an yok: insanlar tek bir arama sorgusuyla değil hedeflerle geliyor (bir gezi planlamak, bir yazılım seçmek, ev döşemek) ve niyet birkaç turda, hatta birkaç oturumda netleşiyor. Yazıdaki örnek: bir konuşma koşuyla ilgili genel bir soruyla başlıyor, birkaç tur sonra ayakkabı sorusuna geliyor. İlk mesaja göre hareket eden bir sistem yanlış niyeti yakalayabilir. </description>
-    </item>
-    <item>
-      <title>Dosyayı kopyalama, işaret et: BigQuery ObjectRef ile unstructured data</title>
-      <link>https://erenulutas.com/sayi/2026-10-21/#4eb3cff6cbc4</link>
-      <guid isPermaLink="false">4eb3cff6cbc4</guid>
-      <pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Google Cloud Blog</category>
-      <description>Görsel, video, ses ve doküman gibi yapılandırılmamış veriyi analiz etmek bugüne kadar yapılandırılmış ve yapılandırılmamış veri için ayrı pipeline’lar yönetmek demekti. Dosyalar Cloud Storage’da dursa bile inference için harici ML iş yükleri orkestre edilip sonuçlar tekrar veri ambarına dikilmek zorundaydı; bu da kırılgan bir adım. Google, ObjectRef ve multimodal veri analitiğini genel kullanıma açtı. ObjectRef, Cloud Storage’daki nesnelere işaret eden yerleşik bir STRUCT tipi: bu işaretçileri normal tablolarda diğer sütunların yanında tutuyorsun ve çok sütunlu, multimodal girdiyi tek bir SQL </description>
-    </item>
-    <item>
-      <title>Agent’ın hafızası: neyi saklayacağına karar vermek ve ‘dreaming’ pipeline’ı (MemCurrent)</title>
-      <link>https://erenulutas.com/sayi/2026-10-20/#dca2db5ccf15</link>
-      <guid isPermaLink="false">dca2db5ccf15</guid>
-      <pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Databricks Engineering</category>
-      <description>Production agent’ı yazmak ve sürdürmek, ‘vibe coding’ ile bir agent çıkarmaktan çok daha zor. Geliştiriciler çoğunlukla kalite (özellikle long-tail görevlerde doğru cevap) ile verimlilik (maliyet ve gecikme) arasında takas yapmak zorunda kalıyor. Memory ikisini birden iyileştirebilecek az sayıdaki yöntemden biri: kullanıcı tercihleri, önceki düzeltmeler, metrik tanımları ve işe yarayan workflow’lar görevler arasında taşınabilir. Ama yazının temel uyarısı şu: daha fazla geçmiş daha iyi memory demek değil; her etkileşimi vermek hem pahalı hem de eski, çelişen ya da alakasız bağlam sokabilir. Ası</description>
-    </item>
-    <item>
-      <title>Round-robin yetmiyor: llm-d 1.0 ile agent trafiği için cache-aware routing</title>
-      <link>https://erenulutas.com/sayi/2026-10-20/#5cd199de4b7d</link>
-      <guid isPermaLink="false">5cd199de4b7d</guid>
-      <pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Google Cloud Blog</category>
-      <description>Google, Red Hat, IBM ve diğerleriyle birlikte kurduğu llm-d’nin 1.0 sürümünü PyTorch Conference’ta yayımladı: CNCF Sandbox projesi, Kubernetes-native, dağıtık LLM inference için açık kaynak bir stack (500’den fazla katkıcı, 25 kuruluş). Gerekçe: bir yıl önce inference trafiğinin çoğu chat’ti (bir prompt, bir cevap). Bugün multi-step agent’lar ve reinforcement learning rollout’ları araçlara dağılıyor, uzun prefix’leri paylaşıyor ve burst’lerle geliyor. Böyle yükü tek makinede ya da generic round-robin load balancer arkasında sunmak hızla çöküyor: replica’lar aynı prompt’ları yeniden hesaplıyor,</description>
-    </item>
-    <item>
-      <title>Token’lar nereye gidiyor? Cloudflare AI code reviewer maliyetini yüzde 68 nasıl düşürdü</title>
-      <link>https://erenulutas.com/sayi/2026-10-19/#a26c408d34d1</link>
-      <guid isPermaLink="false">a26c408d34d1</guid>
-      <pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Cloudflare’in AI code reviewer’ı nisan ayında ortalama 1,19 dolara bir review yapıyordu; ağustos sonunda bu rakam yaklaşık 2,46 dolara çıktı. Mimaride önemli bir değişiklik yoktu: aynı coordinator, aynı specialist reviewer’lar, aynı risk tier’ları. Eylül ortasında agent’lara ‘token’lar nereye gidiyor, agresif biçimde kes’ görevi verildi. Sonuç: kod kalitesi yüksek efor seviyesinde kalarak ortalama review maliyeti en pahalı iki haftanın ortalaması olan 2,43 dolardan 0,77 dolara (yüzde 68) indi; medyan süre 4 dk 09 sn’den 1 dk 32 sn’ye düştü. Tasarrufun yaklaşık yüzde 40’ı reviewer kodundaki değ</description>
-    </item>
-    <item>
-      <title>Router’a daha az iş ver, agent daha güvenilir olsun: Meta’nın thin orchestrator deseni</title>
-      <link>https://erenulutas.com/sayi/2026-10-19/#5641e45c2126</link>
-      <guid isPermaLink="false">5641e45c2126</guid>
-      <pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta, öneri sistemlerindeki data column onboarding işini otomatikleştirmek için önce her şeyi bilen tek bir agent kurdu: konfigürasyon şemaları, kod üretim kuralları, pipeline yönlendirme, doğrulama ve 10’dan fazla veri kaynağı için doldurma kalıpları. Demoda çalıştı, production’da hallucination başladı. Belirli bir bağlam eşiğinden sonra ek bilgi sonucu iyileştirmek yerine bozuyordu: agent kavramları karıştırıyor, bir alt sistemin isimlendirme kuralını diğerine uyguluyordu. Manuel prompt engineering ile bile başarı oranı yüzde 70-80’di; elle hazırlanmış prompt olmadan yüzde 10-20’ye düşüyordu</description>
-    </item>
-    <item>
-      <title>Agent’ı kapanış cümlesine göre notlama: dört eval mühendisliği dersi</title>
-      <link>https://erenulutas.com/sayi/2026-10-16/#debbc6d22d5f</link>
-      <guid isPermaLink="false">debbc6d22d5f</guid>
-      <pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Google Cloud Blog</category>
-      <description>Yazının tezi: agent’lı bir sistemin asıl zorluğu inşası değil ölçümü. Yazar, Google’da yıllardır değerlendirme mühendisliği yürütüyor ve yeni Google Cloud Developer eklentisini bu ilkeleri gerçek geliştirici iş akışlarında denemek için bir test yatağı olarak kullanmış. Çıkan dört ders: 1. Özeti değil yürütme adımlarını notla. İlk değerlendirmede agent’ın son metin cevabını bir LLM hakemi (LLM-as-judge) kontrol listesine göre puanlıyordu. 11 istemlik ilk sette otomatik hakem üç istemi başarısız saydı; ham araç çağrısı kayıtları okununca eklentinin üçünü de geçtiği görüldü. Örnek: rubrik, hiçbir</description>
-    </item>
-    <item>
-      <title>Aynı şeye üç araçta üç ad: Netflix’in observability ontolojisi</title>
-      <link>https://erenulutas.com/sayi/2026-10-16/#1b11483a2cf8</link>
-      <guid isPermaLink="false">1b11483a2cf8</guid>
-      <pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Netflix Tech Blog</category>
-      <description>Netflix’te ana ekran 1,5 saniye yavaşlıyor, alarm çalıyor, ve nedeni bulmak dört saat sürüyor. Zamanın çoğu zor bir hesaba değil, gözlem sistemlerinin zaten bildiği ama hiçbir yerde okunabilir biçimde yazılmamış ilişkileri yeniden kurmaya gidiyor. Her sistem kendi içinde tutarlı, dışarıya kapalı: bir şey bir sistemde ‘uygulama’, ötekinde ‘servis’, üçüncüsünde ‘küme’ oluyor; adları bir ek, bir büyük harf ya da bir yeniden adlandırma ayırıyor. Eksik olan, operasyonel dünyadaki varlıklar üzerine açık ve makinece okunabilir bir anlaşma. Çözüm bir ontoloji: türlerin, özelliklerin ve ilişkilerin biç</description>
-    </item>
-    <item>
-      <title>npm’deki gizli ikili dosya: LLM’e alan bilgisini prompt’la enjekte etmek</title>
-      <link>https://erenulutas.com/sayi/2026-10-16/#2552bec412d6</link>
-      <guid isPermaLink="false">2552bec412d6</guid>
-      <pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Databricks Engineering</category>
-      <description>Databricks, kasım 2025’ten beri npm kayıt defterindeki kötü amaçlı paketleri topluyor. OSV tavsiyeleriyle doğrulanmış 11.413 paket sürümünün yüzde 96,2’sinde kötü amaçlı kod kaynakta saklı ya da harici bir sunucudan indiriliyor. Kalan yüzde 3,8’i (432 sürüm) ikili dosya gömüyor. Az ama tehlikeli: temiz görünen kaynak ve metadata arasına yerleştirilmiş, sembolleri silinmiş opak bir ikili dosya, LLM’i ‘zararsız’ kararına kaydırabiliyor. İkili dosyalı paketler, yalnızca kaynaklılara göre iki kattan fazla sıklıkla kesin bir ‘kötü amaçlı’ karara ulaşamıyor (yüzde 14,4 ve yüzde 6,2). Ekibin hattı: n</description>
-    </item>
-    <item>
-      <title>Trafik topu değil molayı izledi: Meta Dünya Kupası’nda rekor yükü nasıl taşıdı</title>
-      <link>https://erenulutas.com/sayi/2026-10-15/#058a2a8bdcc8</link>
-      <guid isPermaLink="false">058a2a8bdcc8</guid>
-      <pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Her dört yılda bir Dünya Kupası, Meta’nın altyapısı için planlı en büyük stres testi. 2026’da mesajlaşma, video, öneri ve ağ aynı anda rekor kırdı: WhatsApp 19 Temmuz’daki finalde saniyede 30 milyondan fazla mesaj (rekor, bir önceki rekor 12 gün önce 29 milyonla kırılmıştı); Messenger, Threads ve Instagram Direct dakikada 49 milyon mesaj; Instagram öneri trafiği haftalık bazda yüzde 80’e kadar yüksek; canlı video izleme süresi Instagram’da yüzde 90, Facebook’ta yüzde 242 arttı. Asıl bulgu: trafik molaları izledi. Maç olaylarını küresel çıkış trafiğiyle hizalayınca, paylaşımın büyük ölçüde mola</description>
-    </item>
-    <item>
-      <title>Döngüde değil döngünün üstünde: Meta bir uygulamayı AI agent’la nasıl yaptı</title>
-      <link>https://erenulutas.com/sayi/2026-10-15/#adb6c89c63b3</link>
-      <guid isPermaLink="false">adb6c89c63b3</guid>
-      <pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta, Facebook gruplarının derin sohbetleri için yeni bir uygulama olan Forum’u küçük bir ekiple sıfırdan yaptı ve geliştirme sürecine bir AI agent’ı katılımcı olarak aldı. Başarı ölçütü kod miktarı değil, doğrulanmış, üretime hazır sonuç: derlenen, testi geçen ve incelemeden sağ çıkan değişiklik. Fark: human-in-the-loop (mühendis her adımı yürütür, AI içinde yardım eder) yerine human-on-the-loop (agent planla, yaz, derle, test et, düzelt döngüsünü yürütür; mühendis hedefi koyar, izler, sapınca müdahale eder ve onaylar). Yazının uyarısı: doğrulama yoksa sorun kod yazmaktan, bitmiş gibi görünen</description>
     </item>
   </channel>
 </rss>
