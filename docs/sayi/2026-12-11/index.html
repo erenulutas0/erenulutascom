@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi</title>
+<meta name="description" content="Model çağırmak bir fonksiyon çağrısı gibi başlar. Netflix’in model serving yazısı, bunun ne zaman ve neden ayrı bir servise dönüştüğünü ve bedelini anlatıyor. Yanında Cloudflare’in kendi inference engine’ini neden açık kaynak yaptığı.">
+<meta name="author" content="Eren Ulutaş">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131310" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:title" content="11 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:description" content="Model çağırmak bir fonksiyon çağrısı gibi başlar. Netflix’in model serving yazısı, bunun ne zaman ve neden ayrı bir servise dönüştüğünü ve bedelini anlatıyor. Yanında Cloudflare’in kendi inference engine’ini neden açık kaynak yaptığı.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://erenulutas.com/sayi/2026-12-11/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://erenulutas.com/sayi/2026-12-11/">
+<link rel="alternate" type="application/rss+xml" title="Eren&#39;in Mühendislik Gazetesi" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/static/style.css?v=eae14b0f">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<script>
+  // Tema tercihini ilk boyamadan önce uygula (flash olmasın)
+  (function () {
+    try {
+      var t = localStorage.getItem('tema');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark">EU</span>
+      <span class="logo-text">
+        <strong>Eren&#39;in Mühendislik Gazetesi</strong>
+        <em>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</em>
+      </span>
+    </a>
+    <nav class="masthead-nav" aria-label="Ana menü">
+      <a href="/">Bugün</a>
+      <a href="/arsiv/" aria-current="page">Arşiv</a>
+      <a href="/ara/">Ara</a>
+      <a href="/hakkinda/">Hakkında</a>
+      <button id="tema" class="tema" type="button" aria-label="Açık/koyu temayı değiştir" title="Açık/koyu tema">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></g></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" id="ilerleme" aria-hidden="true"></div>
+</header>
+
+<main id="icerik">
+<div class="wrap">
+
+  <header class="edition-head">
+  <div class="edition-bar">
+    <span class="edition-no">Sayı 93</span>
+    <h1 class="edition-date"><time datetime="2026-12-11">11 Aralık 2026, Cuma</time></h1>
+    <nav class="edition-nav" aria-label="Sayılar arası gezinme">
+<a href="/sayi/2026-12-10/" rel="prev"><span aria-hidden="true">←</span> 10 Aralık 2026</a><a href="/sayi/2026-12-14/" rel="next">14 Aralık 2026 <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+<p class="lede">Model çağırmak bir fonksiyon çağrısı gibi başlar. Netflix’in model serving yazısı, bunun ne zaman ve neden ayrı bir servise dönüştüğünü ve bedelini anlatıyor. Yanında Cloudflare’in kendi inference engine’ini neden açık kaynak yaptığı.</p></header>
+
+
+  <div class="layout">
+    <div class="layout-main">
+          <article class="story cover" id="3517f505ad97">
+  <div class="meta">
+<span class="kicker">Günün kapağı</span>    <a class="badge" href="/kaynak/netflix/"
+     style="--brand: #E50914">Netflix Tech Blog</a>
+
+  <span class="meta-item">11 Aralık 2026</span>
+<span class="meta-item">18 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h2 class="cover-title">
+    <a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" rel="noopener nofollow" target="_blank">Fonksiyon çağrısından servise: Netflix’te inference’ın klasik ML’den LLM’e evrimi</a>
+  </h2>
+  <p class="original-title">Inference in Netflix’s Model Serving: From Classical ML to LLMs · Netflix Technology Blog</p>
+
+  <div class="prose"><p>Netflix’te bir model geçmişte bir fonksiyon çağrısı gibiydi: inference adımı, serving iş akışının geri kalanıyla aynı JVM’de çalışıyordu ve uzun süre bu işi basit tuttu. Modeller ağırlaştıkça sınırlar çıktı: ihtiyaç duyulan runtime’ların Java karşılığı yoktu, modeller aynı thread pool ve belleği çekişiyordu ve inference’ı ölçeklemenin tek yolu tüm serving uygulamasını ölçeklemekti. Platform 2026’da yüzlerce model türü ve sürümünü destekliyor ve saniyede yaklaşık 1 milyon istek işliyor.</p><p><strong>Model bir iş akışı.</strong> Netflix’te ‘model’ yalnızca ağırlıklar değil; veriyi bildirip dönüştüren, feature ve tensor’ları kodlayan, eğitilmiş artifact ile inference yapan ve çıktıyı skor, sıralı liste ya da LLM çıktısına çeviren, tek bir versiyonlu artifact olarak yayınlanan bir iş akışı. Böylece aynı mantık hem offline eğitimde hem online serving’de çalışıyor. İnference adımı üç sözleşmeden birini kullanıyor: <strong>feature vector → sayısal skor</strong> (lojistik regresyon, gradient boosted tree), <strong>tensor → tensor</strong> (derin öğrenme) ve <strong>OpenAI API</strong> (LLM’ler). Sözleşmeler aynı adıma takıldığı için iş akışı yapısı değişmeden doğrusal regresyonu sinir ağıyla ya da bir LLM çağrısıyla değiştirmek mümkün.</p><p><strong>Inference’ı süreçten çıkarmak.</strong> İnference ayrı bir servise taşınınca yeni framework’ler, engine’ler ve donanımlar kullanılabildi: yeni bir framework için Java kütüphanesi aramak yerine bir engine takılıyor ve modeller CPU tabanlı serving filosunda olmayan GPU’larda çalışabiliyor. Bu, GPU inference’ı öneri iş akışlarına getirdi ve sonra ilk iç LLM’leri sundu. Ama bedeli yeni bir sistemdi: ayrı bir <strong>control plane</strong> (deploy iki sistemden geçiyor ve sıra katı: inference cluster’ını deploy et, modelin yüklenmesini bekle, sonra serving uygulamasında iş akışını cluster adresiyle yükle; sabit adres rollback’i zorlaştırıyor), standart olmayan özel bir API (KServe V2’den farklı proto formatı, her istekte yeniden serileştirme, özel istemci kütüphanesi) ve iki ayrı inference yolu (aynı JVM’de JNI ile ya da uzaktan; ikisi birden bakım gerektiriyor).</p><p><strong>Birleşik inference servisi.</strong> Üç değişiklik: serving iş akışı servisini, inference servisini ve aralarındaki yönlendirmeyi birlikte deploy eden <strong>tek control plane</strong>; özel API yerine gRPC üzerinden endüstri standardı <strong>Open Inference Protocol (KServe V2)</strong>, böylece istemci kütüphanesi ve çoğu engine için yeniden serileştirme gerekmiyor; ve her model için <strong>tek inference yolu</strong>. (Yazının LLM serving kısmını ve benchmark sonuçlarını okuyamadım; orijinale bak.)</p></div>
+
+  <div class="keypoints">
+    <h3 class="label">Öne çıkanlar</h3>
+    <ol>
+<li><span>Adım sözleşmeleri (girdi/çıktı biçimi) sabitse, adımı yerinde çalıştırmaktan ayrı bir servise taşımaya kadar uygulamayı değiştirebilirsin.</span></li><li><span>Ayrı servise taşımanın bedeli yeni bir control plane, API ve işletme yüküdür.</span></li><li><span>Standart protokol (KServe V2), özel istemci ve yeniden serileştirme maliyetini kaldırır.</span></li><li><span>Aynı model mantığını eğitimde ve serving’de çalıştırmak training-serving skew’i azaltır.</span></li><li><span>Model ve inference’ı birlikte deploy etmek, sıralama ve rollback sorunlarını çözer.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-why">
+      <h3 class="label">Neden önemli?</h3>
+      <p>Çoğu ekip modelini önce uygulamasının içinde çalıştırır. Bu yazı, bunun ne zaman sınıra dayandığını ve ayrılmanın hangi yeni sorunları getirdiğini gösteriyor.</p>
+    </div>
+    <div class="callout callout-you">
+      <h3 class="label">Pratikte</h3>
+      <p>Modelini uygulamana gömmüşsen önce arayüzü ayır: <code>predict(features) -&gt; score</code> gibi tek bir sözleşme tanımla ve uygulama bu arayüze bağımlı olsun. Sonra modeli ayrı bir servise (örneğin ONNX Runtime ya da Triton arkasında) taşımak, çağıran kodu değiştirmeden yapılabilir. Özel bir protokol yazmak yerine mümkünse standart bir protokol (gRPC, KServe V2) kullan.</p>
+    </div>
+  </div>
+
+  <div class="terms">
+    <h3 class="label">Sözlük</h3>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">model serving</span></dt>
+      <dd>Eğitilmiş modeli canlı isteklere cevap verecek biçimde çalıştırma.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">Open Inference Protocol (KServe V2)</span></dt>
+      <dd>Inference sunucularıyla konuşmak için kullanılan açık standart API.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">control plane</span></dt>
+      <dd>Kaynakların deploy, yönlendirme ve yaşam döngüsünü yöneten katman.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">tensor</span></dt>
+      <dd>Derin öğrenme modellerinin girdi ve çıktı olarak kullandığı çok boyutlu sayı dizisi.</dd>
+    </div>
+  </dl>
+
+  </div>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/ml-infrastructure/">#ML infrastructure</a></li>
+  <li><a href="/etiket/inference/">#inference</a></li>
+  <li><a href="/etiket/architecture/">#architecture</a></li>
+  <li><a href="/etiket/serving/">#serving</a></li>
+</ul>
+
+  <a class="readmore" href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    <h2 class="subhead">Kısa kısa</h2>
+<article class="story brief" id="e0d5fc18a0e9">
+  <div class="meta">
+    <a class="badge" href="/kaynak/cloudflare/"
+     style="--brand: #F6821F">Cloudflare Blog</a>
+
+  <span class="meta-item">11 Aralık 2026</span>
+<span class="meta-item">9 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h3 class="brief-title">
+    <a href="https://blog.cloudflare.com/open-sourcing-infire/" rel="noopener nofollow" target="_blank">Kendi inference engine’ini yazmak: Cloudflare Infire’ı neden referans olarak açık kaynak yaptı</a>
+  </h3>
+  <p class="original-title">Open-sourcing Infire: Lessons from building an inference engine in Rust</p>
+  <div class="prose prose-sm"><p>Cloudflare, GPU kapasitesi talebi arttığında verimliliği artırmak için Rust ile kendi inference engine’i <strong>Infire</strong>’ı yazmıştı: fikir, GPU başına daha yüksek throughput ile aynı işi daha az GPU’yla yapmaktı; kendi engine’ini yazmak batching, bellek kullanımı ve CUDA kernel’leri üzerinde kontrol verdi. Yazıya göre bugün Infire, yeni modeller ve serving özellikleri konusunda popüler engine’lerin bir nesil gerisinde; ama bir araştırma projesi olarak amacına ulaştı ve ekip öğrendiklerini paylaşmak için onu referans bir implementasyon olarak açık kaynak yaptı. İlk birden çok GPU gerektiren model Llama 4 Scout (Workers AI’da dört H100) oldu ve ağırlıkların ve hesaplamanın dağıtılmasını gerektirdi. Yazı ayrıca prefill ve decode sunucularının ayrıldığı bir yapıda KV cache’in RDMA ile aktarımını anlatıyor.</p></div>
+
+  <div class="keypoints keypoints-sm">
+    <h4 class="label">Öne çıkanlar</h4>
+    <ol>
+<li><span>Kendi engine’ini yazmanın değeri üretimden çok öğrenme ve kontrol olabilir.</span></li><li><span>Geride kalan bir projeyi referans olarak açmak, emeği boşa harcamamanın yoludur.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-you">
+      <h4 class="label">Pratikte</h4>
+      <p>Bir bileşeni kendin yazıp yazmama kararında şunu sor: bakımını sürdürecek misin? Sürdürmeyeceksen amacı (öğrenmek) bitince belgelendirip arşivle ve hazır bir kütüphaneye geç.</p>
+    </div>
+  </div>
+
+  <details class="terms">
+    <summary class="label">Sözlük · 3 terim</summary>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">inference engine</span></dt>
+      <dd>Modeli GPU’da çalıştırıp istekleri cevaplayan yazılım katmanı.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">KV cache</span></dt>
+      <dd>Transformer’ın işlediği token’lar için tuttuğu key/value tensörleri.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">RDMA</span></dt>
+      <dd>Bir makinenin belleğinden diğerine işlemciyi yormadan doğrudan veri aktarımı.</dd>
+    </div>
+  </dl>
+
+  </details>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/inference/">#inference</a></li>
+  <li><a href="/etiket/rust/">#Rust</a></li>
+  <li><a href="/etiket/gpu/">#GPU</a></li>
+  <li><a href="/etiket/open-source/">#open source</a></li>
+</ul>
+
+  <a class="readmore" href="https://blog.cloudflare.com/open-sourcing-infire/" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    </div>
+    <aside class="layout-aside" aria-label="Bu sayıda">
+  <div class="aside-block">
+    <h2 class="label">Bu sayıda</h2>
+    <ol class="toc" id="toc">
+      <li>
+        <a href="#3517f505ad97">
+          <span class="toc-title">Fonksiyon çağrısından servise: Netflix’te inference’ın klasik ML’den LLM’e evrimi</span>
+          <span class="toc-meta">Netflix Tech Blog · 18 dk</span>
+        </a>
+      </li>
+      <li>
+        <a href="#e0d5fc18a0e9">
+          <span class="toc-title">Kendi inference engine’ini yazmak: Cloudflare Infire’ı neden referans olarak açık kaynak yaptı</span>
+          <span class="toc-meta">Cloudflare Blog · 9 dk</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+  <div class="aside-block aside-facts">
+    <h2 class="label">Künye</h2>
+    <dl class="facts">
+      <div><dt>yazı</dt><dd>2</dd></div>
+      <div><dt>dk okuma</dt><dd>27</dd></div>
+      <div><dt>kaynak</dt><dd>2</dd></div>
+      <div><dt>terim</dt><dd>7</dd></div>
+    </dl>
+  </div>
+</aside>
+
+  </div>
+
+  <nav class="pager" aria-label="Sayılar arası gezinme">
+    <a class="pager-link pager-prev" href="/sayi/2026-12-10/" rel="prev">
+      <span class="pager-label">← Önceki sayı · 10 Aralık 2026</span>
+      <span class="pager-title">Uygulamanın kendi credential’ı yok: Uber’in 30.000 AI-built iç uygulamayı çalıştıran Vibe platformu</span>
+    </a>
+    <a class="pager-link pager-next" href="/sayi/2026-12-14/" rel="next">
+      <span class="pager-label">Sonraki sayı · 14 Aralık 2026 →</span>
+      <span class="pager-title">Hibrit data lake: Uber 750 PB’ı kesintisiz GCP’ye nasıl taşıdı</span>
+    </a>
+  </nav>
+
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <p class="footer-brand">Eren&#39;in Mühendislik Gazetesi</p>
+      <p class="muted">
+        Dünyanın en iyi mühendislik ekiplerinin blog yazılarını derleyip
+        Türkçe özetleyen kişisel bir gazete. Özetler yeni mezun bir mühendisin
+        anlayacağı dilde yazılır; teknik terimlerin İngilizcesi korunur.
+      </p>
+      <p class="muted small num">
+        200 özet · 99 sayı ·
+        12 kaynak
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Kaynaklar</h3>
+      <ul class="footer-sources">
+        <li><a href="https://www.uber.com/blog/engineering/" rel="noopener nofollow" target="_blank">Uber Engineering</a></li>
+        <li><a href="https://netflixtechblog.com" rel="noopener nofollow" target="_blank">Netflix Tech Blog</a></li>
+        <li><a href="https://aws.amazon.com/blogs/architecture/" rel="noopener nofollow" target="_blank">AWS Architecture Blog</a></li>
+        <li><a href="https://blog.cloudflare.com" rel="noopener nofollow" target="_blank">Cloudflare Blog</a></li>
+        <li><a href="https://stripe.com/blog" rel="noopener nofollow" target="_blank">Stripe Engineering</a></li>
+        <li><a href="https://www.databricks.com/blog" rel="noopener nofollow" target="_blank">Databricks Engineering</a></li>
+        <li><a href="https://engineering.fb.com" rel="noopener nofollow" target="_blank">Meta Engineering</a></li>
+        <li><a href="https://openai.com/news/" rel="noopener nofollow" target="_blank">OpenAI Research</a></li>
+        <li><a href="https://www.anthropic.com/engineering" rel="noopener nofollow" target="_blank">Anthropic Engineering</a></li>
+        <li><a href="https://research.google/blog/" rel="noopener nofollow" target="_blank">Google Research</a></li>
+        <li><a href="https://cloud.google.com/blog/" rel="noopener nofollow" target="_blank">Google Cloud Blog</a></li>
+        <li><a href="https://devblogs.microsoft.com/engineering-at-microsoft/" rel="noopener nofollow" target="_blank">Microsoft Engineering</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Eren Ulutaş</h3>
+      <ul class="footer-links">
+        <li><a href="https://github.com/erenulutas0" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/eren-u-55918a2a0" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:eerenulutass@gmail.com">E-posta</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="muted small">
+      Tüm özetler kaynak makalelere bağlıdır; telif orijinal yazarlara aittir.
+      Bu site yalnızca özet ve yönlendirme sunar. © 2026 Eren Ulutaş.
+    </p>
+  </div>
+</footer>
+
+<script src="/static/app.js?v=eae14b0f" defer></script>
+</body>
+</html>

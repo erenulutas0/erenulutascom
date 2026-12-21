@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi</title>
+<meta name="description" content="Konsensüs grubunun üyelerini canlı sistemde değiştirmek, yazması en tehlikeli işlerden biri. Databricks, Lakebase’te her commit’in arkasındaki Paxos quorum’unu yazma sürerken nasıl değiştirdiğini anlatıyor. Yanında Microsoft’tan, 36.000 GPU’luk eğitimde checkpoint’in neden bant genişliğiyle değil küçük mesajlarla tıkandığı.">
+<meta name="author" content="Eren Ulutaş">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131310" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:title" content="17 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:description" content="Konsensüs grubunun üyelerini canlı sistemde değiştirmek, yazması en tehlikeli işlerden biri. Databricks, Lakebase’te her commit’in arkasındaki Paxos quorum’unu yazma sürerken nasıl değiştirdiğini anlatıyor. Yanında Microsoft’tan, 36.000 GPU’luk eğitimde checkpoint’in neden bant genişliğiyle değil küçük mesajlarla tıkandığı.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://erenulutas.com/sayi/2026-12-17/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://erenulutas.com/sayi/2026-12-17/">
+<link rel="alternate" type="application/rss+xml" title="Eren&#39;in Mühendislik Gazetesi" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/static/style.css?v=eae14b0f">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<script>
+  // Tema tercihini ilk boyamadan önce uygula (flash olmasın)
+  (function () {
+    try {
+      var t = localStorage.getItem('tema');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark">EU</span>
+      <span class="logo-text">
+        <strong>Eren&#39;in Mühendislik Gazetesi</strong>
+        <em>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</em>
+      </span>
+    </a>
+    <nav class="masthead-nav" aria-label="Ana menü">
+      <a href="/">Bugün</a>
+      <a href="/arsiv/" aria-current="page">Arşiv</a>
+      <a href="/ara/">Ara</a>
+      <a href="/hakkinda/">Hakkında</a>
+      <button id="tema" class="tema" type="button" aria-label="Açık/koyu temayı değiştir" title="Açık/koyu tema">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></g></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" id="ilerleme" aria-hidden="true"></div>
+</header>
+
+<main id="icerik">
+<div class="wrap">
+
+  <header class="edition-head">
+  <div class="edition-bar">
+    <span class="edition-no">Sayı 97</span>
+    <h1 class="edition-date"><time datetime="2026-12-17">17 Aralık 2026, Perşembe</time></h1>
+    <nav class="edition-nav" aria-label="Sayılar arası gezinme">
+<a href="/sayi/2026-12-16/" rel="prev"><span aria-hidden="true">←</span> 16 Aralık 2026</a><a href="/sayi/2026-12-18/" rel="next">18 Aralık 2026 <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+<p class="lede">Konsensüs grubunun üyelerini canlı sistemde değiştirmek, yazması en tehlikeli işlerden biri. Databricks, Lakebase’te her commit’in arkasındaki Paxos quorum’unu yazma sürerken nasıl değiştirdiğini anlatıyor. Yanında Microsoft’tan, 36.000 GPU’luk eğitimde checkpoint’in neden bant genişliğiyle değil küçük mesajlarla tıkandığı.</p></header>
+
+
+  <div class="layout">
+    <div class="layout-main">
+          <article class="story cover" id="d5f889b8315d">
+  <div class="meta">
+<span class="kicker">Günün kapağı</span>    <a class="badge" href="/kaynak/databricks/"
+     style="--brand: #FF3621">Databricks Engineering</a>
+
+  <span class="meta-item">17 Aralık 2026</span>
+<span class="meta-item">15 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h2 class="cover-title">
+    <a href="https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit" rel="noopener nofollow" target="_blank">Çoğunluğu oy kullanırken değiştirmek: Lakebase’te safekeeper’ların canlı migration’ı</a>
+  </h2>
+  <p class="original-title">How we swap the Paxos quorum behind every Lakebase Postgres commit</p>
+
+  <div class="prose"><p>Lakebase Postgres’te yüksek erişilebilirlik depolamada başlıyor: her commit, istemciye dönmeden önce bir <strong>safekeeper</strong> çoğunluğuna yazılıyor. Safekeeper’lar Postgres’in write-ahead log’unu (WAL) tutan depolama düğümleri ve her veritabanının safekeeper’ları availability zone’lara yayılmış. Üç safekeeper’la bir tanesi düşse veritabanı commit etmeyi sürdürüyor ama artık başka bir arızayı kaldıramıyor; yedeklilik için eksik olanı veritabanı yazma yaparken değiştirmek gerekiyor. Bakım, donanım emekliliği ve yük dengeleme de değişim nedenleri.</p><p>Zor kısım bayt kopyalamak değil: <strong>her commit’te kimin oy hakkı olduğunu, işlemler commit olurken değiştirmek.</strong> Yanlış yapılırsa iki yazıcı da kendisinde çoğunluk olduğuna inanıp aynı veritabanının iki geçerli ama çelişkili geçmişini üretebilir. Raft ve birçok Multi-Paxos sisteminde üyelik değişikliği konsensüs leader’ından geçip konsensüs log’una yazılır. Lakebase’te leader Postgres compute’u ve birçok compute sıfıra ölçeklenmiş; sadece bir makineyi değiştirmek için hepsini uyandırmak istemediler. Çözüm: değişiklik leader’ın elinden alınıp ayrı bir servise, <strong>Storage Controller</strong>’a verildi; üyelik değişikliklerini konsensüs log’u dışında kendisi sıralıyor ve <strong>joint consensus</strong> ile doğrudan safekeeper’lara uyguluyor. Sıfıra ölçeklenmiş veritabanı uyur durumda kalıyor, çalışan bir veritabanı yeniden başlamadan sürüyor.</p><p><strong>Mekanizma.</strong> Üyelik açık bir konfigürasyon olarak her değişimde artan bir sayacla, <strong>generation</strong> ile sürümleniyor. Generation bir <strong>fencing token</strong>: yeni olan her eskiyi geçersiz kılıyor ve iki farklı konfigürasyon aynı generation’ı paylaşmıyor; safekeeper’lar konfigürasyonu kalıcı yazıyor ve kendi generation’ından farklı oy ve WAL isteklerini reddediyor. Generation, Paxos <strong>term</strong>’inden önce kontrol ediliyor: term ‘şimdiki yazıcı kim?’, generation ‘şimdiki üyeler kim?’ sorusunu cevaplıyor ve yazıcıyı üyeler seçtiği için önce üyeler netleşmeli. Controller otoriter konfigürasyonu güçlü tutarlı bir veritabanında tutuyor ve atomik <strong>compare-and-swap</strong> ile değiştiriyor; iki eşzamanlı deneme aynı sonraki generation’ı oluşturamıyor, böylece birden çok controller instance’ı yarışsa bile tek bir kalıcı sıra var.</p><p>Sürümleme hangi konfigürasyonun kazandığını söylüyor ama hepsinin aynı anda geçmesini sağlamıyor; bir süre bazıları eski konfigürasyonla çalışıyor. {A, B, C}’den doğrudan {B, C, D}’ye atlamak, çakışmayan çoğunluklarla iki tarafın da commit edebildiği naif yer değiştirmedir. Bu yüzden geçiş iki fazlı: önce yeni konfigürasyon duyuruluyor, sonra iki koşul sırayla sağlandığında tamamlanıyor; birlikte bir bariyer oluşturuyorlar. (Yazının geri kalan adımlarını okuyamadım; orijinale bak.)</p></div>
+
+  <div class="keypoints">
+    <h3 class="label">Öne çıkanlar</h3>
+    <ol>
+<li><span>Üyelik değişikliği ayrı bir sorundur: kimin oy kullandığı, kimin yazdığından önce netleşmeli.</span></li><li><span>Fencing token (generation) eski konfigürasyonu geçersiz kılar.</span></li><li><span>Compare-and-swap, eşzamanlı denemelere tek bir sıra verir.</span></li><li><span>Eski ve yeni çoğunluğun kesişmediği anlık bir pencere bırakan doğrudan geçiş güvensizdir; iki fazlı joint consensus gerekir.</span></li><li><span>Değişikliği konsensüs leader’ının dışına almak, uyuyan veritabanlarını uyandırmadan işi yapar.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-why">
+      <h3 class="label">Neden önemli?</h3>
+      <p>‘Bir düğümü değiştir’ rutin gibi görünür ama durumlu bir kümede güvenlik garantisini zorlaştırır. Bu yazı, konsensüs literatürünün üyelik değişikliği kısmının gerçek bir sistemde nasıl uygulandığını gösteriyor.</p>
+    </div>
+    <div class="callout callout-you">
+      <h3 class="label">Pratikte</h3>
+      <p>Konsensüs yazmasan da fencing token fikrini her yerde kullanabilirsin: bir kilit ya da lease aldığında artan bir sayı (token) da al ve her yazma isteğine ekle; depolama, daha eski token’lı bir isteği reddetsin. Böylece gecikmiş ya da kopmuş bir eski sahip, yeni sahibin verisini bozamaz.</p>
+    </div>
+  </div>
+
+  <div class="terms">
+    <h3 class="label">Sözlük</h3>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">write-ahead log (WAL)</span></dt>
+      <dd>Değişikliklerin kalıcı hâle gelmeden önce sırayla yazıldığı kayıt; veritabanı bundan yeniden kurulabilir.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">quorum</span></dt>
+      <dd>Bir kararın geçerli sayılması için gereken çoğunluk.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">fencing token</span></dt>
+      <dd>Eski bir sahibin işlem yapmasını engelleyen, sürekli artan numara.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">joint consensus</span></dt>
+      <dd>Üyelik değişirken hem eski hem yeni çoğunluğun onayını isteyen geçiş yöntemi.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">compare-and-swap (CAS)</span></dt>
+      <dd>Bir değeri yalnızca beklenen önceki değeri hâlâ taşıyorsa güncelleyen atomik işlem.</dd>
+    </div>
+  </dl>
+
+  </div>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/distributed-systems/">#distributed systems</a></li>
+  <li><a href="/etiket/consensus/">#consensus</a></li>
+  <li><a href="/etiket/postgres/">#Postgres</a></li>
+  <li><a href="/etiket/reliability/">#reliability</a></li>
+</ul>
+
+  <a class="readmore" href="https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    <h2 class="subhead">Kısa kısa</h2>
+<article class="story brief" id="d51585cce7f3">
+  <div class="meta">
+    <a class="badge" href="/kaynak/microsoft/"
+     style="--brand: #0078D4">Microsoft Engineering</a>
+
+  <span class="meta-item">17 Aralık 2026</span>
+<span class="meta-item">7 dk okuma</span>  <span class="meta-item level level-ileri">ileri</span>
+</div>
+
+  <h3 class="brief-title">
+    <a href="https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/" rel="noopener nofollow" target="_blank">Checkpoint’i yavaşlatan bant genişliği değil, küçük mesajlardı: 36.000 rank’lik koordinasyon</a>
+  </h3>
+  <p class="original-title">Checkpointing LLM training at 36,000 ranks: what broke and what scaled - Engineering@Microsoft</p>
+  <div class="prose prose-sm"><p>Büyük model checkpoint’i genelde bant genişliği problemi sayılır ve o kısım iyi paralelleşir: her rank kendi shard’ını yazar. Microsoft’un sorunu çok daha küçüktü: tensor yazımlarının etrafında her rank’in neyin nereye kaydedildiği konusunda diğerleriyle anlaşması gerekiyor. Birkaç kilobaytlık bu mesajlar birkaç bin rank’te checkpoint başına onlarca saniye aldı; 36.000 simüle rank’te ve stres boyutlu yükte checkpoint hiç bitmedi. Koordinasyon 20 dakika sürüyorsa her 10 dakikada bir checkpoint alamazsın; checkpoint sıklığı bir arızada ne kadar işin yeniden hesaplanacağını belirliyor.</p><p>Eski yapı PyTorch’un TCPStore’unun eski backend’i ve rank 0’ın sırayla tek tek okuduğu bir döngüydü. Üç sorun: sabit okuma sırası (rank 17 yavaşsa rank 0 diğerlerini bekliyor), 36.000 okumanın tamamını rank 0’ın yapması ve tek thread’li sunucu. Çözüm erişim kalıbını değiştirmek: ayrı bir <strong>Redis</strong> sunucusu, her rank’in kendi key’ine (TTL’li) aynı anda yazması, rank 0’ın sırayla değil <strong>MGET</strong> ile toplu okuyup gelenleri tutması ve gelmeyeni backoff ile yoklaması, scatter’ın parti parti boru hattıyla yapılması. 4.096 rank’te scatter yaklaşık 11 kat, gather 14 kat hızlandı (20,2 sn → 1,9 sn ve 17,5 sn → 1,2 sn); 64 kat daha çok rank’te eski yapı 190-200 kat yavaşlarken yeni yapı 34-43 kat yavaşladı.</p><p>Sürpriz: tek okuyucu darboğazı. Sunucu yükü tepe noktada saniyede 10.000 işlemin altında kaldı; yavaş olan, rank 0’daki tek bir Python sürecinin rank başına bir gidiş-dönüş yapıp payload’ları tek tek deserialize etmesiydi. Daha çok Redis sunucusu bunu hızlandırmıyordu; <strong>toplu işlem</strong> en çok işe yaradı (36.000 rank’te scatter 22,2 dakikadan 8,4 dakikaya). Thread’ler yardım etmedi: deserialization Python’un GIL’i altında CPU işi. Bir hata dersi de: ilk sürümde rank’ler paylaşılan bir listeye push edip rank 0 pop ediyordu; Redis istemcisi zaman aşımında yeniden denediği için, pop başarılı olup cevap kaybolunca yeniden deneme boş buldu ve rank 0 sonsuza dek bekledi. Çözüm: rank başına anahtar ve yıkıcı olmayan GET/MGET, her şey gelince silme ve yedek olarak TTL. (Yazının sonunu okuyamadım.)</p></div>
+
+  <div class="keypoints keypoints-sm">
+    <h4 class="label">Öne çıkanlar</h4>
+    <ol>
+<li><span>Ölçekte darboğaz çoğu zaman büyük veri değil, çok sayıda küçük mesajın koordinasyonudur.</span></li><li><span>Sabit sırayla okumak yavaş bir üyeyi herkese bekletir; gelen kadarını topla.</span></li><li><span>Tek okuyucu darboğazında sunucu eklemek yardım etmez; okuma kalıbını toplu yap.</span></li><li><span>Yıkıcı okuma (pop) ile otomatik yeniden deneme birlikte güvenli değildir.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-you">
+      <h4 class="label">Pratikte</h4>
+      <p>Çok sayıda iş parçasının sonucunu toplayan kodunda (toplu API çağrısı, paralel worker’lar) sonuçları tamamlanma sırasıyla topla (<code>as_completed</code>) ve bir kuyruğa yazarken yıkıcı okuma yerine anahtarlı, idempotent bir yapı kullan. Yeniden denenen işlemlerde ikinci çalıştırma birincinin sonucunu bozmamalı.</p>
+    </div>
+  </div>
+
+  <details class="terms">
+    <summary class="label">Sözlük · 4 terim</summary>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">checkpointing</span></dt>
+      <dd>Eğitimin durumunu düzenli aralıklarla kaydedip arızada oradan devam etme.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">rank</span></dt>
+      <dd>Dağıtık eğitimde bir sürecin (çoğunlukla bir GPU’nun) sıra numarası.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">scatter/gather</span></dt>
+      <dd>Bir süreçten tümüne veri dağıtma ve tümünden bir sürece veri toplama işlemleri.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">GIL</span></dt>
+      <dd>Python’da aynı anda yalnızca bir thread’in bayt kodu çalıştırmasına izin veren kilit.</dd>
+    </div>
+  </dl>
+
+  </details>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/ml-infrastructure/">#ML infrastructure</a></li>
+  <li><a href="/etiket/distributed-training/">#distributed training</a></li>
+  <li><a href="/etiket/performance/">#performance</a></li>
+  <li><a href="/etiket/redis/">#Redis</a></li>
+</ul>
+
+  <a class="readmore" href="https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+    </div>
+    <aside class="layout-aside" aria-label="Bu sayıda">
+  <div class="aside-block">
+    <h2 class="label">Bu sayıda</h2>
+    <ol class="toc" id="toc">
+      <li>
+        <a href="#d5f889b8315d">
+          <span class="toc-title">Çoğunluğu oy kullanırken değiştirmek: Lakebase’te safekeeper’ların canlı migration’ı</span>
+          <span class="toc-meta">Databricks Engineering · 15 dk</span>
+        </a>
+      </li>
+      <li>
+        <a href="#d51585cce7f3">
+          <span class="toc-title">Checkpoint’i yavaşlatan bant genişliği değil, küçük mesajlardı: 36.000 rank’lik koordinasyon</span>
+          <span class="toc-meta">Microsoft Engineering · 7 dk</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+  <div class="aside-block aside-facts">
+    <h2 class="label">Künye</h2>
+    <dl class="facts">
+      <div><dt>yazı</dt><dd>2</dd></div>
+      <div><dt>dk okuma</dt><dd>22</dd></div>
+      <div><dt>kaynak</dt><dd>2</dd></div>
+      <div><dt>terim</dt><dd>9</dd></div>
+    </dl>
+  </div>
+</aside>
+
+  </div>
+
+  <nav class="pager" aria-label="Sayılar arası gezinme">
+    <a class="pager-link pager-prev" href="/sayi/2026-12-16/" rel="prev">
+      <span class="pager-label">← Önceki sayı · 16 Aralık 2026</span>
+      <span class="pager-title">En iyi model yok, ölçülen model var: Uber SWE Benchmark’ının dört bulgusu</span>
+    </a>
+    <a class="pager-link pager-next" href="/sayi/2026-12-18/" rel="next">
+      <span class="pager-label">Sonraki sayı · 18 Aralık 2026 →</span>
+      <span class="pager-title">Henüz geçerli olmayan sertifika: RPKI kesintisinde BGP’de ne görüldü</span>
+    </a>
+  </nav>
+
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <p class="footer-brand">Eren&#39;in Mühendislik Gazetesi</p>
+      <p class="muted">
+        Dünyanın en iyi mühendislik ekiplerinin blog yazılarını derleyip
+        Türkçe özetleyen kişisel bir gazete. Özetler yeni mezun bir mühendisin
+        anlayacağı dilde yazılır; teknik terimlerin İngilizcesi korunur.
+      </p>
+      <p class="muted small num">
+        200 özet · 99 sayı ·
+        12 kaynak
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Kaynaklar</h3>
+      <ul class="footer-sources">
+        <li><a href="https://www.uber.com/blog/engineering/" rel="noopener nofollow" target="_blank">Uber Engineering</a></li>
+        <li><a href="https://netflixtechblog.com" rel="noopener nofollow" target="_blank">Netflix Tech Blog</a></li>
+        <li><a href="https://aws.amazon.com/blogs/architecture/" rel="noopener nofollow" target="_blank">AWS Architecture Blog</a></li>
+        <li><a href="https://blog.cloudflare.com" rel="noopener nofollow" target="_blank">Cloudflare Blog</a></li>
+        <li><a href="https://stripe.com/blog" rel="noopener nofollow" target="_blank">Stripe Engineering</a></li>
+        <li><a href="https://www.databricks.com/blog" rel="noopener nofollow" target="_blank">Databricks Engineering</a></li>
+        <li><a href="https://engineering.fb.com" rel="noopener nofollow" target="_blank">Meta Engineering</a></li>
+        <li><a href="https://openai.com/news/" rel="noopener nofollow" target="_blank">OpenAI Research</a></li>
+        <li><a href="https://www.anthropic.com/engineering" rel="noopener nofollow" target="_blank">Anthropic Engineering</a></li>
+        <li><a href="https://research.google/blog/" rel="noopener nofollow" target="_blank">Google Research</a></li>
+        <li><a href="https://cloud.google.com/blog/" rel="noopener nofollow" target="_blank">Google Cloud Blog</a></li>
+        <li><a href="https://devblogs.microsoft.com/engineering-at-microsoft/" rel="noopener nofollow" target="_blank">Microsoft Engineering</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Eren Ulutaş</h3>
+      <ul class="footer-links">
+        <li><a href="https://github.com/erenulutas0" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/eren-u-55918a2a0" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:eerenulutass@gmail.com">E-posta</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="muted small">
+      Tüm özetler kaynak makalelere bağlıdır; telif orijinal yazarlara aittir.
+      Bu site yalnızca özet ve yönlendirme sunar. © 2026 Eren Ulutaş.
+    </p>
+  </div>
+</footer>
+
+<script src="/static/app.js?v=eae14b0f" defer></script>
+</body>
+</html>

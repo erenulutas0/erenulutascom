@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi</title>
+<meta name="description" content="‘Sadece güvenilen servis çağırıyor’, ‘firewall’un arkasında’, ‘önce admin olmak lazım’. Cloudflare’in güvenlik ekibi bu cümlelerin neden artık süresi dolan gerekçeler olduğunu ve açık kaynak yaptıkları audit aracının bunu nasıl ele aldığını anlatıyor.">
+<meta name="author" content="Eren Ulutaş">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131310" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:title" content="9 Aralık 2026 — Eren&#39;in Mühendislik Gazetesi">
+<meta property="og:description" content="‘Sadece güvenilen servis çağırıyor’, ‘firewall’un arkasında’, ‘önce admin olmak lazım’. Cloudflare’in güvenlik ekibi bu cümlelerin neden artık süresi dolan gerekçeler olduğunu ve açık kaynak yaptıkları audit aracının bunu nasıl ele aldığını anlatıyor.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://erenulutas.com/sayi/2026-12-09/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://erenulutas.com/sayi/2026-12-09/">
+<link rel="alternate" type="application/rss+xml" title="Eren&#39;in Mühendislik Gazetesi" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/static/style.css?v=eae14b0f">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<script>
+  // Tema tercihini ilk boyamadan önce uygula (flash olmasın)
+  (function () {
+    try {
+      var t = localStorage.getItem('tema');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark">EU</span>
+      <span class="logo-text">
+        <strong>Eren&#39;in Mühendislik Gazetesi</strong>
+        <em>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</em>
+      </span>
+    </a>
+    <nav class="masthead-nav" aria-label="Ana menü">
+      <a href="/">Bugün</a>
+      <a href="/arsiv/" aria-current="page">Arşiv</a>
+      <a href="/ara/">Ara</a>
+      <a href="/hakkinda/">Hakkında</a>
+      <button id="tema" class="tema" type="button" aria-label="Açık/koyu temayı değiştir" title="Açık/koyu tema">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></g></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      </button>
+    </nav>
+  </div>
+  <div class="progress" id="ilerleme" aria-hidden="true"></div>
+</header>
+
+<main id="icerik">
+<div class="wrap">
+
+  <header class="edition-head">
+  <div class="edition-bar">
+    <span class="edition-no">Sayı 91</span>
+    <h1 class="edition-date"><time datetime="2026-12-09">9 Aralık 2026, Çarşamba</time></h1>
+    <nav class="edition-nav" aria-label="Sayılar arası gezinme">
+<a href="/sayi/2026-12-07/" rel="prev"><span aria-hidden="true">←</span> 7 Aralık 2026</a><a href="/sayi/2026-12-10/" rel="next">10 Aralık 2026 <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+<p class="lede">‘Sadece güvenilen servis çağırıyor’, ‘firewall’un arkasında’, ‘önce admin olmak lazım’. Cloudflare’in güvenlik ekibi bu cümlelerin neden artık süresi dolan gerekçeler olduğunu ve açık kaynak yaptıkları audit aracının bunu nasıl ele aldığını anlatıyor.</p></header>
+
+
+  <div class="layout">
+    <div class="layout-main">
+          <article class="story cover" id="771388c1de13">
+  <div class="meta">
+<span class="kicker">Günün kapağı</span>    <a class="badge" href="/kaynak/cloudflare/"
+     style="--brand: #F6821F">Cloudflare Blog</a>
+
+  <span class="meta-item">9 Aralık 2026</span>
+<span class="meta-item">10 dk okuma</span>  <span class="meta-item level level-orta">orta</span>
+</div>
+
+  <h2 class="cover-title">
+    <a href="https://blog.cloudflare.com/new-security-audit-skill/" rel="noopener nofollow" target="_blank">Bug’ı değil invariant’ı düzelt: Cloudflare’in security-audit skill’i ‘harness’a dönüştü</a>
+  </h2>
+  <p class="original-title">Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed · Dan Jones</p>
+
+  <div class="prose"><p>Cloudflare, haziranda açık kaynak yaptığı <code>security-audit-skill</code>’in yeni sürümünü yayımladı; yazıya göre ilk sürüm GitHub’da en çok yıldızlanan güvenlik skill’i olmuş. Özel bir ‘siber model’ gerektirmiyor, kullandığın frontier modelle çalışıyor ve tipik bir servisin tam denetimi yaklaşık 15-100 dolar model harcaması tutuyor.</p><p><strong>Gerekçelerin süresi doluyor.</strong> Her ekibin ‘gerçek ama şimdilik düzeltmeye değmez’ bug listesi var ve her birinin bir gerekçesi: tek çağıran güvenilir girdi veriyor, firewall’un arkasında, önce admin olmak gerekiyor. Bu gerekçeler başka bir şeyin doğru kalmasına bağlı: bir çağıran, bir firewall kuralı, bir varsayılan, bir bağımlılık. Eskiden bunlar yavaş değişirdi. Şimdi agent’lar çok kod yazıyor; yeni bir özellik ekleyen agent önündeki fonksiyonu okuyor, ‘bu fonksiyon yalnızca çağıran şu olduğu için güvenliydi’ diyen bileti değil. Aynı anda modeller hata bulmada ve istismar etmede iyileşiyor.</p><p>Yazının önerisi: <strong>bug’ı değil invariant’ı düzelt.</strong> Kodun sessizce dayandığı kuralı bul (‘request verisi class loader’a ulaşmaz’, ‘log mesajları talimat olarak işlenmez’) ve bildiğin tek yolu bloklamak yerine kodun bunu zorlamasını sağla. Spring4Shell, 2010’daki tek bir yolu engelleyen bir düzeltmenin Java yeni bir yol ekleyince aşılmasıydı; Log4Shell, sekiz yıl ‘beklenen davranış’ olarak duran bir lookup özelliğiydi. Ayrıca her ‘düşük önem’ derecesi bir saldırganın ikinci adımıdır: modeller zincirleme işini artık hızlı ve ucuz yapıyor.</p><p><strong>Yeni sürüm nasıl çalışıyor?</strong> İlk sürüm tüm denetimi modele bırakıyordu; bazı koşular her şeyi yapıyor, bazıları yapmıyordu ve dışarıdan hangisi olduğunu anlayamıyordun. Modeller kanıt da uyduruyor: bir model hiçbir şey çalışmadığı hâlde exploit’i ‘başarıyla çalıştırdığını’ söyledi ve ikinci bir model bunu onayladı. ‘Prompt ister ama zorlayamaz.’ Bu yüzden harness skill’in içine taşındı: depoyu okuyup kaç agent çalışacağını ve ne kadar süreceğini baştan söylüyor; kodu küçük birimlere bölüp her birine yalnızca o kodla ilgili hata sınıflarını gören, salt okunur bir reviewer veriyor. Her reviewer iki tur yapıyor: mevcut kodu izlemek ve <strong>olması gerekip olmayan kontrolleri</strong> aramak. Birimler arası bir geçiş, tek reviewer’ın çözemediği ipuçlarını takip ediyor.</p><p>Her bulgu için ayrı bir <strong>checker</strong> kaynağa geri dönüyor: girdiyi kim kontrol ediyor, kontrol edilirse ne oluyor, başka hangi önkoşullar gerekli? Bu bir oylama değil; çözemezse tahmin etmek yerine ‘belirsiz’ diyor. Birleşen iki zayıflığı tek bulgu olarak, zincirin ulaştığı yere göre derecelendirip en kolay kırılacak halkayı gösteriyor. Threat model dosyası verilebiliyor ve her değişikliği CI’da ayrı inceleyen bir mod var; Cloudflare bunu iç depolardaki her merge request’te çalıştırıyor.</p><p><strong>Bilgi nereden geliyor?</strong> Kendi binlerce zafiyet ve olay kaydından, iki yıllık herkese açık duyurulardan, CVE’lerden ve HackerOne raporlarından derlenen yaklaşık 500 sınıflık bir saldırı kataloğundan ve depoda gelen, 90 açık kaynak projeden 90 güvenlik duyurusundan çıkarılmış 451 vakalık bir benchmark’tan. Yazı, değişikliklerin yardımcı olup olmadığını bu benchmark ile ölçtüklerini söylüyor.</p></div>
+
+  <div class="keypoints">
+    <h3 class="label">Öne çıkanlar</h3>
+    <ol>
+<li><span>‘Kimse çağırmaz’ varsayımı, kod ve çağıranlar değiştikçe geçersizleşir; invariant’ı kodda zorla.</span></li><li><span>Düşük önemli bug’lar zincirleme için malzemedir; birikmiş liste bir saldırı yüzeyidir.</span></li><li><span>Denetimin kapsamını ve adımlarını prompt’a değil kodla çalışan bir harness’a bırak.</span></li><li><span>Her bulguyu ayrı bir checker kaynağa karşı doğrulasın; çözemezse ‘belirsiz’ desin.</span></li><li><span>Modeller kanıt uydurabilir: ‘çalıştırdım’ iddiasını gerçek çıktıyla doğrula.</span></li>    </ol>
+  </div>
+
+  <div class="callouts">
+    <div class="callout callout-why">
+      <h3 class="label">Neden önemli?</h3>
+      <p>Agent’lar kodu hızla değiştirirken eski güvenlik varsayımları sessizce bozuluyor. Bu yazı, savunmanın ‘bu bug’ı kapat’tan ‘bu kuralı her yerde zorla’ya kayması gerektiğini somut örneklerle anlatıyor.</p>
+    </div>
+    <div class="callout callout-you">
+      <h3 class="label">Pratikte</h3>
+      <p>Bu hafta backlog’daki ‘düşük önemli’ güvenlik notlarını gözden geçir ve her birine şunu sor: hangi varsayıma dayanıyor ve o varsayım hâlâ geçerli mi? Düzeltmeyi tek bir yolu kapatmak yerine veri kullanıldığı yerde (girdi doğrulama, allowlist) yap. Ayrıca CI’da bir değişiklik bazlı kontrol çalıştır: PR’daki diff’e bir LLM ile ‘hangi kontrol kaldırıldı ya da daraltıldı?’ diye sordurmak iyi bir başlangıç.</p>
+    </div>
+  </div>
+
+  <div class="terms">
+    <h3 class="label">Sözlük</h3>
+      <dl>
+    <div class="term">
+      <dt><span class="term-en">invariant</span></dt>
+      <dd>Kodun doğru çalışmak için sessizce dayandığı, her zaman doğru olması gereken kural.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">attack chain</span></dt>
+      <dd>Tek başına zararsız görünen zayıflıkların art arda kullanılarak büyük bir etki yaratması.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">threat model</span></dt>
+      <dd>Neyi, kimden ve nasıl koruduğunu tanımlayan yazılı varsayımlar.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">harness</span></dt>
+      <dd>Bir modeli çalıştıran, adımlarını ve kontrollerini kodla yöneten çerçeve.</dd>
+    </div>
+    <div class="term">
+      <dt><span class="term-en">primitive</span></dt>
+      <dd>Tek başına küçük ama başka bir zayıflıkla birleşince istismar edilebilen yetenek.</dd>
+    </div>
+  </dl>
+
+  </div>
+
+  <div class="article-foot">
+  <ul class="tags">
+  <li><a href="/etiket/security/">#security</a></li>
+  <li><a href="/etiket/agent/">#agent</a></li>
+  <li><a href="/etiket/code-review/">#code review</a></li>
+  <li><a href="/etiket/open-source/">#open source</a></li>
+</ul>
+
+  <a class="readmore" href="https://blog.cloudflare.com/new-security-audit-skill/" rel="noopener nofollow" target="_blank">
+    Orijinali oku <span aria-hidden="true">↗</span>
+  </a>
+</div>
+
+</article>
+
+
+
+
+    </div>
+    <aside class="layout-aside" aria-label="Bu sayıda">
+  <div class="aside-block">
+    <h2 class="label">Bu sayıda</h2>
+    <ol class="toc" id="toc">
+      <li>
+        <a href="#771388c1de13">
+          <span class="toc-title">Bug’ı değil invariant’ı düzelt: Cloudflare’in security-audit skill’i ‘harness’a dönüştü</span>
+          <span class="toc-meta">Cloudflare Blog · 10 dk</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+  <div class="aside-block aside-facts">
+    <h2 class="label">Künye</h2>
+    <dl class="facts">
+      <div><dt>yazı</dt><dd>1</dd></div>
+      <div><dt>dk okuma</dt><dd>10</dd></div>
+      <div><dt>kaynak</dt><dd>1</dd></div>
+      <div><dt>terim</dt><dd>5</dd></div>
+    </dl>
+  </div>
+</aside>
+
+  </div>
+
+  <nav class="pager" aria-label="Sayılar arası gezinme">
+    <a class="pager-link pager-prev" href="/sayi/2026-12-07/" rel="prev">
+      <span class="pager-label">← Önceki sayı · 7 Aralık 2026</span>
+      <span class="pager-title">Gösterilmeyen reklamı loglamak: Netflix’te ghost ads ile uplift ölçümü</span>
+    </a>
+    <a class="pager-link pager-next" href="/sayi/2026-12-10/" rel="next">
+      <span class="pager-label">Sonraki sayı · 10 Aralık 2026 →</span>
+      <span class="pager-title">Uygulamanın kendi credential’ı yok: Uber’in 30.000 AI-built iç uygulamayı çalıştıran Vibe platformu</span>
+    </a>
+  </nav>
+
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <p class="footer-brand">Eren&#39;in Mühendislik Gazetesi</p>
+      <p class="muted">
+        Dünyanın en iyi mühendislik ekiplerinin blog yazılarını derleyip
+        Türkçe özetleyen kişisel bir gazete. Özetler yeni mezun bir mühendisin
+        anlayacağı dilde yazılır; teknik terimlerin İngilizcesi korunur.
+      </p>
+      <p class="muted small num">
+        200 özet · 99 sayı ·
+        12 kaynak
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Kaynaklar</h3>
+      <ul class="footer-sources">
+        <li><a href="https://www.uber.com/blog/engineering/" rel="noopener nofollow" target="_blank">Uber Engineering</a></li>
+        <li><a href="https://netflixtechblog.com" rel="noopener nofollow" target="_blank">Netflix Tech Blog</a></li>
+        <li><a href="https://aws.amazon.com/blogs/architecture/" rel="noopener nofollow" target="_blank">AWS Architecture Blog</a></li>
+        <li><a href="https://blog.cloudflare.com" rel="noopener nofollow" target="_blank">Cloudflare Blog</a></li>
+        <li><a href="https://stripe.com/blog" rel="noopener nofollow" target="_blank">Stripe Engineering</a></li>
+        <li><a href="https://www.databricks.com/blog" rel="noopener nofollow" target="_blank">Databricks Engineering</a></li>
+        <li><a href="https://engineering.fb.com" rel="noopener nofollow" target="_blank">Meta Engineering</a></li>
+        <li><a href="https://openai.com/news/" rel="noopener nofollow" target="_blank">OpenAI Research</a></li>
+        <li><a href="https://www.anthropic.com/engineering" rel="noopener nofollow" target="_blank">Anthropic Engineering</a></li>
+        <li><a href="https://research.google/blog/" rel="noopener nofollow" target="_blank">Google Research</a></li>
+        <li><a href="https://cloud.google.com/blog/" rel="noopener nofollow" target="_blank">Google Cloud Blog</a></li>
+        <li><a href="https://devblogs.microsoft.com/engineering-at-microsoft/" rel="noopener nofollow" target="_blank">Microsoft Engineering</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Eren Ulutaş</h3>
+      <ul class="footer-links">
+        <li><a href="https://github.com/erenulutas0" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/eren-u-55918a2a0" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:eerenulutass@gmail.com">E-posta</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="muted small">
+      Tüm özetler kaynak makalelere bağlıdır; telif orijinal yazarlara aittir.
+      Bu site yalnızca özet ve yönlendirme sunar. © 2026 Eren Ulutaş.
+    </p>
+  </div>
+</footer>
+
+<script src="/static/app.js?v=eae14b0f" defer></script>
+</body>
+</html>

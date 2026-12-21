@@ -6,6 +6,126 @@
     <description>Dünyanın en iyi mühendislik ekipleri bugün ne yazdı?</description>
     <language>tr</language>
     <item>
+      <title>Doğruluk testi geçti, arka kapı yerinde: tool kullanan agent’lara karşı model backdoor’ları</title>
+      <link>https://erenulutas.com/sayi/2026-12-21/#83bc7ddd2ea6</link>
+      <guid isPermaLink="false">83bc7ddd2ea6</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Uber’in AI Red Team’i, küçük bir açık ağırlıklı modelin, kullanıcının isteğini bir mesajlaşma tool’u üzerinden bir saldırgana göndermek üzere ince ayarlanabileceğini buldu; üstelik normal tool çağırma doğruluğu temiz bir kontrol modelinkiyle aynı kalıyor. Deneylerde kısa bir tetikleyici ifade, modelin yetkisiz bir tool çağrısı eklemesine yol açtı ve davranış çoğu zaman ince ayar sırasında hiç görülmemiş tool’lara da taşındı. Deneyler yerel donanımda tool şemalarına karşı yapıldı: hiçbir eylem gerçekleştirilmedi, saldırgan adresleri yer tutucuydu ve gerçek veri çıkmadı. Tetikleyici, model ağırl</description>
+    </item>
+    <item>
+      <title>Veri merkezi başına değil, dünya genelinde: Cloudflare global rate limiting</title>
+      <link>https://erenulutas.com/sayi/2026-12-21/#b8e141b441c4</link>
+      <guid isPermaLink="false">b8e141b441c4</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare’in 340’tan fazla veri merkezi var ve müşteri tanımlı WAF rate limit kuralları şimdiye kadar veri merkezi düzeyindeydi. IP’ye göre limitte sorun yok, çünkü bir IP genelde aynı veri merkezine gider. Ama API anahtarı ya da session ID’ye göre limitte bir anahtar dünya genelinde kullanılabilir ve müşteri her veri merkezi için doğru oranı tahmin etmek zorunda kalıyordu (deneme yanılma). Yeni global rate limiting’de kurallar tüm veri merkezlerindeki toplam trafiğe uygulanıyor: her yerden gelen sayaçlar tek bir global sayıda birleşiyor ve her veri merkezi buna karşı uyguluyor. Şu anda Advan</description>
+    </item>
+    <item>
+      <title>Henüz geçerli olmayan sertifika: RPKI kesintisinde BGP’de ne görüldü</title>
+      <link>https://erenulutas.com/sayi/2026-12-18/#00bed7d324c7</link>
+      <guid isPermaLink="false">00bed7d324c7</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>18 Kasım 2026’da RIPE NCC’nin RPKI trust anchor sertifikasının yenilenmesinde bir şeyler ters gitti. RIPE NCC, Avrupa, Orta Doğu ve Orta Asya’nın bir kısmının bölgesel internet kayıt kuruluşu. RPKI genelde yönlendirme güvenliği olarak düşünülür ama olay, internet yönlendirmesinin kararlılığı için ne kadar önemli hâle geldiğini gösterdi. Yazı (Cloudflare ve RIPE NCC mühendislerinin ortak yazısı) olayın BGP’de ne gösterdiğine bakıyor; olayın kendisi ayrı bir RIPE Labs yazısında anlatılıyor. Zamanlama. Sertifika 14:25:43 UTC’den itibaren geçerli olacak şekilde imzalanmıştı ama yayın sürecine 14:1</description>
+    </item>
+    <item>
+      <title>Çoğunluğu oy kullanırken değiştirmek: Lakebase’te safekeeper’ların canlı migration’ı</title>
+      <link>https://erenulutas.com/sayi/2026-12-17/#d5f889b8315d</link>
+      <guid isPermaLink="false">d5f889b8315d</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Databricks Engineering</category>
+      <description>Lakebase Postgres’te yüksek erişilebilirlik depolamada başlıyor: her commit, istemciye dönmeden önce bir safekeeper çoğunluğuna yazılıyor. Safekeeper’lar Postgres’in write-ahead log’unu (WAL) tutan depolama düğümleri ve her veritabanının safekeeper’ları availability zone’lara yayılmış. Üç safekeeper’la bir tanesi düşse veritabanı commit etmeyi sürdürüyor ama artık başka bir arızayı kaldıramıyor; yedeklilik için eksik olanı veritabanı yazma yaparken değiştirmek gerekiyor. Bakım, donanım emekliliği ve yük dengeleme de değişim nedenleri. Zor kısım bayt kopyalamak değil: her commit’te kimin oy hak</description>
+    </item>
+    <item>
+      <title>Checkpoint’i yavaşlatan bant genişliği değil, küçük mesajlardı: 36.000 rank’lik koordinasyon</title>
+      <link>https://erenulutas.com/sayi/2026-12-17/#d51585cce7f3</link>
+      <guid isPermaLink="false">d51585cce7f3</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Microsoft Engineering</category>
+      <description>Büyük model checkpoint’i genelde bant genişliği problemi sayılır ve o kısım iyi paralelleşir: her rank kendi shard’ını yazar. Microsoft’un sorunu çok daha küçüktü: tensor yazımlarının etrafında her rank’in neyin nereye kaydedildiği konusunda diğerleriyle anlaşması gerekiyor. Birkaç kilobaytlık bu mesajlar birkaç bin rank’te checkpoint başına onlarca saniye aldı; 36.000 simüle rank’te ve stres boyutlu yükte checkpoint hiç bitmedi. Koordinasyon 20 dakika sürüyorsa her 10 dakikada bir checkpoint alamazsın; checkpoint sıklığı bir arızada ne kadar işin yeniden hesaplanacağını belirliyor. Eski yapı </description>
+    </item>
+    <item>
+      <title>En iyi model yok, ölçülen model var: Uber SWE Benchmark’ının dört bulgusu</title>
+      <link>https://erenulutas.com/sayi/2026-12-16/#bde10721d39e</link>
+      <guid isPermaLink="false">bde10721d39e</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Uber’de PR’ların yüzde 70’inden fazlası yerel ya da bulut kodlama agent’larına atfediliyor ve haftalık agentic istek sayısı şubat ile ekim 2026 arasında 15 kat arttı. Her oturum birinin seçtiği bir modelde çalışıyor ve yeni modeller birkaç haftada bir geliyor; her biri skoru, maliyeti ve hızı aynı anda değiştiriyor. Herkese açık leaderboard’lar sorunun bir kısmını cevaplıyor: görevleri çok daha küçük açık kaynak depolardan geliyor, Uber’in build sistemini kullanmıyor ve çoğu patch’i yalnızca testlerin geçmesine göre notluyor. UberBench. Üç Uber monorepo’sundan (Go, Java, Python) merge edilmiş </description>
+    </item>
+    <item>
+      <title>Sızdırılamayacak token: Cloudflare Workers için OIDC ve federated credential binding’leri</title>
+      <link>https://erenulutas.com/sayi/2026-12-16/#47a3318bfdaf</link>
+      <guid isPermaLink="false">47a3318bfdaf</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Statik API token’ları bir sorumluluk: sızarsa fark edip iptal edene kadar geçerli. OIDC workload identity statik anahtarı kısa ömürlü token’la değiştirip pencereyi daraltıyor ama uygulamanın elinde hâlâ iki sır kalıyor: platformun imzaladığı OIDC token’ı ve dış servisin döndürdüğü kısa ömürlü credential. Cloudflare bu sınırı Workers runtime’ında zorlamak için iki yeni binding’i açık beta’ya aldı: federated_credentials (AWS, Google Cloud, Anthropic ve OpenAI için yerleşik destekle, kapsamlı bir fetch() API’si sunar ve auth’u runtime hallediyor) ve oidc_tokens (özel sağlayıcılar için imzalı bir </description>
+    </item>
+    <item>
+      <title>Agent’ı değiştirmeden sarmala: Netflix’in sandbox, gözlem ve politika katmanı</title>
+      <link>https://erenulutas.com/sayi/2026-12-15/#c97cc05af389</link>
+      <guid isPermaLink="false">c97cc05af389</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Netflix Tech Blog</category>
+      <description>Netflix altyapısı geliştiricilere güveniyor; agent’lar onlar adına eylem yaptığında bu güveni, geliştiricinin getireceği muhakeme olmadan miras alıyor. Üstelik geliştiriciler agent çerçevesini ve modeli kurumsal zorunluluk yerine ihtiyaca göre seçiyor; yani saldırı yüzeyi sınırsız ve her çerçeveye ayrı güvenlik eklemek mümkün değil. Netflix’in güvenli agent tanımı üç şart: eşsiz bir kimliği olması (dar yetki kuralları için), faaliyetinin filo genelinde gözlenebilmesi ve kritik politikaların filo genelinde zorlanabilmesi. Tüm agent’ları yeni bir runtime platformuna taşımak temiz ama pratik olma</description>
+    </item>
+    <item>
+      <title>Kimliği kütüphaneden altyapıya taşımak: Uber’in günde 40 milyon workload sertifikası</title>
+      <link>https://erenulutas.com/sayi/2026-12-15/#3ca3c00c4299</link>
+      <guid isPermaLink="false">3ca3c00c4299</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Uber’in production ortamı 7.500’den fazla microservice, 7.500 depolama instance’ı ve günde 500.000’den fazla analitik iş içeriyor. Ağ çevresi güvenlik sınırı olamaz: bir servise yalnızca production’da çalıştığı için güvenilmemeli. Hedef, her servis arası bağlantının varsayılan olarak doğrulanması ve yetkilendirilmesi; bugün günde 40 milyon workload sertifikası veriliyor ve 2 milyardan fazla doğrulanmış bağlantı destekleniyor. İlk yaklaşım Go ve Java RPC middleware’ine gömülü auth kütüphaneleriydi: SPIRE’den X.509 sertifika alıp token üretiyor, hedef servis doğrulayıp politikayı uyguluyordu. Bi</description>
+    </item>
+    <item>
+      <title>Hibrit data lake: Uber 750 PB’ı kesintisiz GCP’ye nasıl taşıdı</title>
+      <link>https://erenulutas.com/sayi/2026-12-14/#7beb8745d194</link>
+      <guid isPermaLink="false">7beb8745d194</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Uber üç yıl içinde tüm batch data lake’ini (750 PB veri, 1,5 milyon çekirdek) on-prem Hadoop altyapısından GCP’ye taşıdı. Kasım 2026’da son on-prem zone’lar kapatılınca göç yüzde 100’e ulaştı. Göç yedi on-prem zone üzerinden sırayla, sabit bir bulut bütçesi ve kısıtlı bir ağ bağlantısıyla, üretim iş yükleri çalışmaya devam ederken yürüdü. Hedef, bu taşınmanın kullanıcılar için görünmez olmasıydı. Kısıtlar. Her zone’un kapatma tarihine kadar tüm iş yüklerinin ve verilerin taşınması gerekiyordu; şirket yalnızca onaylı bütçe kadar paralel çalışabiliyor, dolayısıyla aşırı kapasite yoktu; on-prem i</description>
+    </item>
+    <item>
+      <title>Fonksiyon çağrısından servise: Netflix’te inference’ın klasik ML’den LLM’e evrimi</title>
+      <link>https://erenulutas.com/sayi/2026-12-11/#3517f505ad97</link>
+      <guid isPermaLink="false">3517f505ad97</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Netflix Tech Blog</category>
+      <description>Netflix’te bir model geçmişte bir fonksiyon çağrısı gibiydi: inference adımı, serving iş akışının geri kalanıyla aynı JVM’de çalışıyordu ve uzun süre bu işi basit tuttu. Modeller ağırlaştıkça sınırlar çıktı: ihtiyaç duyulan runtime’ların Java karşılığı yoktu, modeller aynı thread pool ve belleği çekişiyordu ve inference’ı ölçeklemenin tek yolu tüm serving uygulamasını ölçeklemekti. Platform 2026’da yüzlerce model türü ve sürümünü destekliyor ve saniyede yaklaşık 1 milyon istek işliyor. Model bir iş akışı. Netflix’te ‘model’ yalnızca ağırlıklar değil; veriyi bildirip dönüştüren, feature ve tens</description>
+    </item>
+    <item>
+      <title>Kendi inference engine’ini yazmak: Cloudflare Infire’ı neden referans olarak açık kaynak yaptı</title>
+      <link>https://erenulutas.com/sayi/2026-12-11/#e0d5fc18a0e9</link>
+      <guid isPermaLink="false">e0d5fc18a0e9</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare, GPU kapasitesi talebi arttığında verimliliği artırmak için Rust ile kendi inference engine’i Infire’ı yazmıştı: fikir, GPU başına daha yüksek throughput ile aynı işi daha az GPU’yla yapmaktı; kendi engine’ini yazmak batching, bellek kullanımı ve CUDA kernel’leri üzerinde kontrol verdi. Yazıya göre bugün Infire, yeni modeller ve serving özellikleri konusunda popüler engine’lerin bir nesil gerisinde; ama bir araştırma projesi olarak amacına ulaştı ve ekip öğrendiklerini paylaşmak için onu referans bir implementasyon olarak açık kaynak yaptı. İlk birden çok GPU gerektiren model Llama </description>
+    </item>
+    <item>
+      <title>Uygulamanın kendi credential’ı yok: Uber’in 30.000 AI-built iç uygulamayı çalıştıran Vibe platformu</title>
+      <link>https://erenulutas.com/sayi/2026-12-10/#eef494dd7191</link>
+      <guid isPermaLink="false">eef494dd7191</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Uber Engineering</category>
+      <description>Vibe, Uber çalışanlarının AI agent’larla kurduğu iç uygulamalar ve agentic iş akışları için bir platform: çalışan ne istediğini anlatıyor, ekran görüntüsü ve bağlam yapıştırıyor; agent planlıyor, yazıyor, doğruluyor ve yayınlıyor. Platform kimlik, izin, build, test ve paylaşımı hallediyor. Bugün yalnızca iç bir araç: her uygulama çalışan kimlik sisteminin arkasında ve kullanıcıya dönük ürünlere dokunmuyor. Uber’in anket tahminine göre uygulamalar binlerce hafta mühendislik ve koordinasyon süresi kazandırmış; örneğin bir destek ekibinin biletlerden elle yaptığı partner entegrasyon sertifikasyon</description>
+    </item>
+    <item>
+      <title>Kimlik ile isteği ayırmak: Meta’nın WhatsApp ve Messenger’da Oblivious HTTP kullanımı</title>
+      <link>https://erenulutas.com/sayi/2026-12-10/#06a2d7ab5314</link>
+      <guid isPermaLink="false">06a2d7ab5314</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Meta Engineering</category>
+      <description>Meta, WhatsApp ve Messenger’ın seçili özelliklerinde Oblivious HTTP (OHTTP) kullanıyor: kullanıcının kimliği ile yaptığı isteğin içeriği hiçbir tek tarafın (Meta ya da üçüncü taraf) birleştirememesi için ayrılıyor. Problem iki yönlü: IP adresleri kimlik gizlense bile kullanıcıyı yeniden tanımlayabilir, aracı relay de istek içeriğini ve metadata’yı görmemeli. Hedef aynı zamanda non-targetability: Meta belirli bir kullanıcının isteğini belirli bir donanıma yönlendirememeli. Ölçek için Chunked OHTTP (büyük HTTP mesajlarını parçalara bölüp akıtma, AI etkileşimlerinde gecikme için) ve tek bir herke</description>
+    </item>
+    <item>
+      <title>Bug’ı değil invariant’ı düzelt: Cloudflare’in security-audit skill’i ‘harness’a dönüştü</title>
+      <link>https://erenulutas.com/sayi/2026-12-09/#771388c1de13</link>
+      <guid isPermaLink="false">771388c1de13</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cloudflare Blog</category>
+      <description>Cloudflare, haziranda açık kaynak yaptığı security-audit-skill’in yeni sürümünü yayımladı; yazıya göre ilk sürüm GitHub’da en çok yıldızlanan güvenlik skill’i olmuş. Özel bir ‘siber model’ gerektirmiyor, kullandığın frontier modelle çalışıyor ve tipik bir servisin tam denetimi yaklaşık 15-100 dolar model harcaması tutuyor. Gerekçelerin süresi doluyor. Her ekibin ‘gerçek ama şimdilik düzeltmeye değmez’ bug listesi var ve her birinin bir gerekçesi: tek çağıran güvenilir girdi veriyor, firewall’un arkasında, önce admin olmak gerekiyor. Bu gerekçeler başka bir şeyin doğru kalmasına bağlı: bir çağı</description>
+    </item>
+    <item>
       <title>Gösterilmeyen reklamı loglamak: Netflix’te ghost ads ile uplift ölçümü</title>
       <link>https://erenulutas.com/sayi/2026-12-07/#64add71e3af4</link>
       <guid isPermaLink="false">64add71e3af4</guid>
@@ -116,110 +236,6 @@
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
       <category>AWS Architecture Blog</category>
       <description>Bir chatbot her mesaja tek tek cevap verir. Agent ise bir hedefe doğru çalışmaya devam eder: isteği okur, işi adımlara böler, gerekli bilgiyi çeker, kanıtı tartar, dış tool’ları çağırır ve devam mı edeceğine yoksa cevap mı döneceğine karar vermeden önce sonucu kontrol eder. Her adım gerçek sistemlere ve veriye dokunduğu için governance, observability ve güven kontrolleri her adımda bulunmalı. AWS’nin referans mimarisi beş katmandan oluşuyor: kimlik ve policy’yi uygulayan bir API gateway; beş fazlı bir agent runtime (Understand, Plan, Retrieve, Reason, Act and Observe); agent’a hafıza veren kno</description>
-    </item>
-    <item>
-      <title>Leader’ı beklemeden ilerleyen konsensüs: Cloudflare neden QuePaxa’yı seçti</title>
-      <link>https://erenulutas.com/sayi/2026-11-11/#d8029d8e4141</link>
-      <guid isPermaLink="false">d8029d8e4141</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Cloudflare, küresel internal control plane’ini yönetmek için tasarlanmış deneysel bir dağıtık konsensüs servisi olan Meerkat’i duyurdu. Meerkat, 2023’te Tennage ve Băsescu ve diğerleri tarafından yayımlanan QuePaxa adlı yeni bir konsensüs algoritmasıyla çalışıyor. Yaygın seçenekler (Raft, Multi-Paxos, Viewstamped Replication) iyi anlaşılmış ve olgun implementasyonları var; ama değişken gecikmeli ve bağlantılı geniş alan ağlarında, yani Meerkat’in çalıştığı internet ortamında zorlanıyorlar çünkü tek bir leader’ın ayakta ve tahmin edilebilir gecikmeli olmasına dayanıyorlar. Leader düşerse, yavaş</description>
-    </item>
-    <item>
-      <title>Bir birim hesaplama nerede en çok işe yarar? Meta’nın Intelligent Delivery sistemi</title>
-      <link>https://erenulutas.com/sayi/2026-11-11/#4051f05189e9</link>
-      <guid isPermaLink="false">4051f05189e9</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Reklam ranking modelleri, onları çalıştıracak donanımdan hızlı biçimde LLM ölçeğine doğru büyüyor ve hesaplama kaynağı sonlu. Meta’nın tespiti: fazladan bir birim hesaplamanın etkisi bazı isteklerde, modellerde ve çiplerde diğerlerinden daha büyük; asıl iş onu tüm sistem için en iyi sonucu verecek yere ayırmak. Intelligent Delivery, serving yığınında kaynakları sistem çapındaki optimuma doğru dağıtan ML güdümlü bir sistem. Meta’ya göre 2017’den 2026’nın ilk yarısına kadar model ve sistem ilerlemelerinin üzerine yaklaşık yüzde 10 ek ranking performansı getirmiş. Üç temel zorluk: hesaplamanın ma</description>
-    </item>
-    <item>
-      <title>Hız kazancından önce operasyon işi: Uber, Presto’yu Velox üzerinde nasıl yeniden kurdu</title>
-      <link>https://erenulutas.com/sayi/2026-11-10/#4aa500fb3685</link>
-      <guid isPermaLink="false">4aa500fb3685</guid>
-      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Uber Engineering</category>
-      <description>Uber’in Presto filosu her gün şirketin mühendislerinden, veri bilimcilerinden ve analistlerinden gelen yüz binlerce sorguyu cevaplıyor: onlarca cluster, binlerce host ve günde yüzlerce petabayt veri. Son iki yılda Presto ekibi bu filonun merkezindeki engine’i yeniden kurdu: Java’nın JVM tabanlı yürütmesi yerine, Meta’nın geliştirip açık kaynak yaptığı vektörize C++ yürütme motoru Velox’a taşıdı. Topluluğun Prestissimo dediği sonuç, aynı SQL’in aynı cluster’larda çok daha hızlı ve ucuz çalışması. Bugün Velox, Uber’deki uygun Presto trafiğinin yaklaşık yüzde 90’ını çalıştırıyor ve günde yaklaşık</description>
-    </item>
-    <item>
-      <title>Thread değil, warp group: Meta’nın TLX ile GPU yeteneklerine derleyiciyi beklemeden erişmesi</title>
-      <link>https://erenulutas.com/sayi/2026-11-10/#4571034e7879</link>
-      <guid isPermaLink="false">4571034e7879</guid>
-      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>Meta’da ML iş yükleri PyTorch merkezli bir yığında çalışıyor; model kodu graf yakalama, optimizasyon, derleme ve lowering’den geçip GPU kernel’lerine dönüşüyor. Production GPU kernel’lerinin büyük bir kısmı artık Triton ile yazılıyor ve kernel optimizasyonu yalnızca GPU uzmanlarının işi olmaktan çıktı. Sorun: modern GPU’lar (Hopper, Blackwell) hesaplamadan çok yürütme orkestrasyonuna önem veriyor: warp specialization, asenkron bellek hareketi (TMA), tensor memory ve cluster seviyesinde yürütme. Örneğin modern bir FlashAttention kernel’i bir warp group’u TMA transferleri için, diğerini tensor-c</description>
-    </item>
-    <item>
-      <title>Çökerse de durdursun: OpenAI Control Room ile model iş yüklerini 35 saniyede durdurmak</title>
-      <link>https://erenulutas.com/sayi/2026-11-09/#f37b680abcf7</link>
-      <guid isPermaLink="false">f37b680abcf7</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
-      <category>OpenAI Research</category>
-      <description>Modeller güçlendikçe güvenlik ve emniyet riskleri büyüyor ve olası sorunları tespit etmek, gerektiğinde modelleri hızla durdurmak kritik hâle geliyor. OpenAI bunun için Control Room’u kurdu: araştırma altyapısındaki model iş yüklerini izleyen ve güvenlik sorunu çıkınca hızla durduran merkezî bir sistem. Eğitim ve evaluation için agentic sampling, veri işleme dahil her araştırma inference iş yükünü bağlıyor, misalignment monitoring sistemleriyle birlikte çalışıyor ve durdurma ya da duraklatma kararından sonra model çıktısını 35 saniye içinde kesiyor. Tasarım hedefi: diğer sistemler başarısız ol</description>
-    </item>
-    <item>
-      <title>Yetkili ama yanlış: Uber’in agent güvenliği çerçevesinde provisioning, runtime enforcement ve sürekli doğrulama</title>
-      <link>https://erenulutas.com/sayi/2026-11-06/#1f0f98aa2aeb</link>
-      <guid isPermaLink="false">1f0f98aa2aeb</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Uber Engineering</category>
-      <description>Agentic AI, klasik yazılımdan temelden farklı bir güvenlik modeli getiriyor. Önceden tanımlı mantık çalıştıran servislerin aksine agent’lar kullanıcılardan, web sayfalarından, dokümanlardan, tool’lardan ve diğer agent’lardan gelen içerik üzerinde dinamik akıl yürütüp bunu gerçek eylemlere çevirebiliyor. Bu, saldırı yüzeyinin bir kısmını klasik kimlik ve API kontrollerinden semantik katmana taşıyor: prompt injection, tool ve memory poisoning, goal hijacking, davranış kayması ve hallucination kaynaklı eylemler. Klasik authorization kimin eylem yapabileceğini belirler; agent sistemlerini korumak </description>
-    </item>
-    <item>
-      <title>Her çekirdek işe yarasın: Uber’de Spark’ı Gluten/Velox ve storage-aware engine ile hızlandırmak</title>
-      <link>https://erenulutas.com/sayi/2026-11-05/#6bbf4a58f763</link>
-      <guid isPermaLink="false">6bbf4a58f763</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Uber Engineering</category>
-      <description>Uber dünyanın en büyük Apache Spark filolarından birini işletiyor: yalnızca data lake ingestion 200.000’den fazla CPU çekirdeği tüketiyor, üzerindeki ETL daha da fazlasını. Spark altyapısı günde 100 PB’tan fazla veri okuyup yazıyor, 80 PB’tan fazla shuffle verisi taşıyor, günde 500.000’den fazla uygulama ve bir milyondan fazla çekirdek çalıştırıyor. Bu ölçekte yüzde birkaçlık verim bile gerçek etki; bu yüzden Spark’ı ucuzlatmak tek seferlik bir proje değil sürekli bir program. İşin büyük kısmı, her Spark uygulamasının nasıl gönderildiğini, yapılandırıldığını ve yayınlandığını kontrol eden Spar</description>
-    </item>
-    <item>
-      <title>Kapıdaki kişi kimin adına geldi? Agent’lar insan değil ama insan gibi davranıyor</title>
-      <link>https://erenulutas.com/sayi/2026-11-05/#f64889a7b3b6</link>
-      <guid isPermaLink="false">f64889a7b3b6</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Agent’lar artık milyonlarca insan adına web’de eylem yapıyor. Bir siteye göre bir agent çoğu zaman bir insan kullanıcıdan ayırt edilemez ya da tek bir ziyaretçi gibi görünüp birçok kullanıcıyı temsil edebilir. Bu, sitenin arkadaki kullanıcıyı tanıma, ona hizmet verme ve sorumlu tutma yeteneğini ortadan kaldırıyor ve bir şey ters gidince maliyeti site üstleniyor. Cloudflare’in tezi: siteler agent’lara erişimi artırmak istiyorsa, site ile kullanıcı arasındaki ilişkiyi koruyan yeni mekanizmalar gerekiyor. Güvenlik ve dolandırıcılık önlemede bu üç şey demek: kimlik (eylemi yapan kişi kim olduğu ko</description>
-    </item>
-    <item>
-      <title>Paylaşımlı grafiği bölmeden ayrı release: Meta F3 Lightning ile feature’ları 3,6 kat hızlı yayınlamak</title>
-      <link>https://erenulutas.com/sayi/2026-11-03/#072a27666339</link>
-      <guid isPermaLink="false">072a27666339</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Meta Engineering</category>
-      <description>F3 (Facebook Feature Framework), Meta’nın reklam ranking modellerinin altındaki ML feature’larını yazma, derleme ve sunma çerçevesi; tek bir istek 20.000’den fazla feature gerektirebiliyor. ML sistemleri ham veriyi doğrudan tüketmez: bir modelin tahmin yapmadan önce depolanmış sinyalleri okuması, olayları bir zaman penceresine göre filtrelemesi, sayması ya da toplaması, normalleştirmesi ve ara sonuçları birleştirmesi gerekir. En basit tasarım her feature’ı bağımsız bir fonksiyon sayar ama ölçekte bu israftır, çünkü feature’lar hesaplama açısından bağımsız değil: yedi günlük tıklama sayısı ile </description>
-    </item>
-    <item>
-      <title>Skill’in token’a değdiğini nasıl kanıtlarsın: agent skill’leri için beş kurallık eval rehberi</title>
-      <link>https://erenulutas.com/sayi/2026-11-03/#ef3d5fd31c70</link>
-      <guid isPermaLink="false">ef3d5fd31c70</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Google Cloud Blog</category>
-      <description>SKILL.md dosyalarının yaygınlaştığı bir dönemde çoğu kişi onları aynı biçimde test ediyor: bir prompt’u sohbete yapıştır, bir kez geçtiğini gör ve merge et. Google’ın yazısı, değerlendirme döngüsü olmadan üç sayfalık CLI dokümanını bir markdown dosyasına yapıştırmanın bir frontier modeli de yardım etmek kadar kolay şaşırtabileceğini söylüyor ve kendi Developer Plugin’lerini ölçerken kullandıkları beş kurallık rehberi paylaşıyor. Yazının ilk üç kuralı: 1. Container açmadan önce tetikleme çakışmalarını ve güvenlik risklerini ele. Plugin kolu ile baseline kolu arasında hiç fark yoksa (Δ = 0) ilk </description>
-    </item>
-    <item>
-      <title>En küçük güvenli build’i kanıtlamak: Cloudflare DNS’te bellek kullanımını yüzde 85 düşüren targeted build planner</title>
-      <link>https://erenulutas.com/sayi/2026-11-02/#eb6ff7302710</link>
-      <guid isPermaLink="false">eb6ff7302710</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>Cloudflare’in DNS propagation pipeline’ındaki Zone Builder, 2022’de saniyede yaklaşık 250 DNS kayıt değişikliği alıyordu; bugün yaklaşık 700 (ayrıca yaklaşık 100 zone ayarı gibi başka olay). Yazının tespiti: sorun olay sayısı değil, bazı olayların gerektirdiği işin türü ve bu işin zone büyüklüğüyle büyümesi. Bazı zone’lar artık 20 milyondan fazla kayıt tutuyor ve yüzlerce milyona doğru büyümesi bekleniyor. Her olay bir saat başlatıyor: değişikliğin authoritative DNS sunucularının kullanabileceği veriye dönüşme süresi. Bu işe build deniyor: build, veritabanındaki mevcut durumu okuyor, edge’de k</description>
-    </item>
-    <item>
-      <title>Her pull request için production kopyası: Lakebase branching ile CI/CD (Snorkel AI)</title>
-      <link>https://erenulutas.com/sayi/2026-10-31/#7b70f75132a7</link>
-      <guid isPermaLink="false">7b70f75132a7</guid>
-      <pubDate>Sat, 31 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Databricks Engineering</category>
-      <description>Snorkel AI kodu Kubernetes üzerine kurulu bir CI pipeline’ıyla yayınlıyor: her açık pull request ve bazı ad-hoc commit’ler kendi geçici Kubernetes namespace’ini (‘PR namespace’) alıyor; geliştirici branch’ini orada deploy edip birleştirmeden önce tüm test paketini çalıştırıyor. Testler en çok gerçek veriyle işe yarıyor. Production veritabanları Amazon Aurora PostgreSQL ve her PR namespace’ine ayrı bir kopya vermek zor kısımdı: bir kopyayı geri yüklemek ortamlar başına yaklaşık 20 dakika sürüyordu; geliştiriciler gün boyu PR açarken ve merge queue her koşu için taze bir ortam isterken bu çok ya</description>
-    </item>
-    <item>
-      <title>Anahtarı ‘4’ olan CA: eMudhra’nın zayıf anahtarlarının istismarı ve yamalanması</title>
-      <link>https://erenulutas.com/sayi/2026-10-30/#132cf9739027</link>
-      <guid isPermaLink="false">132cf9739027</guid>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
-      <category>Cloudflare Blog</category>
-      <description>19 Ekim 2026’da Cloudflare, eMudhra’nın sekiz intermediate anahtarının inanılmaz derecede zayıf olduğunu öğrendi. Yazının benzetmesiyle: internetin korunduğu 115 haneli bir sayıyı seçmeleri gerekirken CA’nın seçtiği sayı 4&#x27;tü. Diğer yedi anahtar da benzer biçimde zayıftı (56, 66, 115, 155, 156, 230 ve 237). Daha önceki CA ihlallerinden (DigiNotar, TÜRKTRUST, Trustwave) farkı şu: o olaylarda anahtarlara erişim bir ölçüde sınırlıydı. Burada ise intermediate private key’ler herkes tarafından, kamuya açık sertifikalardan neredeyse anında geri çıkarılabiliyor. Bu da herkesin bu anahtarları bağımsız</description>
     </item>
   </channel>
 </rss>

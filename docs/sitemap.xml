@@ -4,6 +4,15 @@
   <url><loc>https://erenulutas.com/arsiv/</loc></url>
   <url><loc>https://erenulutas.com/hakkinda/</loc></url>
   <url><loc>https://erenulutas.com/ara/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-21/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-18/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-17/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-16/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-15/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-14/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-11/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-10/</loc></url>
+  <url><loc>https://erenulutas.com/sayi/2026-12-09/</loc></url>
   <url><loc>https://erenulutas.com/sayi/2026-12-07/</loc></url>
   <url><loc>https://erenulutas.com/sayi/2026-12-04/</loc></url>
   <url><loc>https://erenulutas.com/sayi/2026-12-03/</loc></url>
@@ -105,15 +114,59 @@
   <url><loc>https://erenulutas.com/kaynak/anthropic/</loc></url>
   <url><loc>https://erenulutas.com/kaynak/google-research/</loc></url>
   <url><loc>https://erenulutas.com/kaynak/google-cloud/</loc></url>
+  <url><loc>https://erenulutas.com/kaynak/microsoft/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/security/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/supply-chain/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/llm/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/red-teaming/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/rate-limiting/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/distributed-systems/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/waf/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/scalability/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/networking/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/bgp/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/rpki/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/incident/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/consensus/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/postgres/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/reliability/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/ml-infrastructure/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/distributed-training/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/performance/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/redis/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/agent/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/evaluation/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/benchmark/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/cost/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/oidc/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/credentials/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/serverless/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/sandbox/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/policy/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/zero-trust/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/service-mesh/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/identity/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/data-engineering/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/migration/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/data-lake/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/cloud/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/inference/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/architecture/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/serving/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/rust/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/gpu/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/open-source/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/platform/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/mcp/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/privacy/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/protocol/</loc></url>
+  <url><loc>https://erenulutas.com/etiket/code-review/</loc></url>
   <url><loc>https://erenulutas.com/etiket/experimentation/</loc></url>
   <url><loc>https://erenulutas.com/etiket/a-b-testing/</loc></url>
   <url><loc>https://erenulutas.com/etiket/causal-inference/</loc></url>
   <url><loc>https://erenulutas.com/etiket/ads/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/agent/</loc></url>
   <url><loc>https://erenulutas.com/etiket/capacity/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/ml-infrastructure/</loc></url>
   <url><loc>https://erenulutas.com/etiket/autoscaling/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/reliability/</loc></url>
   <url><loc>https://erenulutas.com/etiket/multi-tenancy/</loc></url>
   <url><loc>https://erenulutas.com/etiket/load-shedding/</loc></url>
   <url><loc>https://erenulutas.com/etiket/jvm/</loc></url>
@@ -124,11 +177,6 @@
   <url><loc>https://erenulutas.com/etiket/cryptography/</loc></url>
   <url><loc>https://erenulutas.com/etiket/post-quantum/</loc></url>
   <url><loc>https://erenulutas.com/etiket/tls/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/security/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/networking/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/architecture/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/evaluation/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/cost/</loc></url>
   <url><loc>https://erenulutas.com/etiket/developer-experience/</loc></url>
   <url><loc>https://erenulutas.com/etiket/testing/</loc></url>
   <url><loc>https://erenulutas.com/etiket/dns/</loc></url>
@@ -137,41 +185,29 @@
   <url><loc>https://erenulutas.com/etiket/nginx/</loc></url>
   <url><loc>https://erenulutas.com/etiket/cve/</loc></url>
   <url><loc>https://erenulutas.com/etiket/http-2/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/performance/</loc></url>
   <url><loc>https://erenulutas.com/etiket/debugging/</loc></url>
   <url><loc>https://erenulutas.com/etiket/workflow/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/data-engineering/</loc></url>
   <url><loc>https://erenulutas.com/etiket/cdc/</loc></url>
   <url><loc>https://erenulutas.com/etiket/apache-iceberg/</loc></url>
   <url><loc>https://erenulutas.com/etiket/streaming/</loc></url>
   <url><loc>https://erenulutas.com/etiket/recommender-systems/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/llm/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/waf/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/credentials/</loc></url>
   <url><loc>https://erenulutas.com/etiket/governance/</loc></url>
   <url><loc>https://erenulutas.com/etiket/observability/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/distributed-systems/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/consensus/</loc></url>
   <url><loc>https://erenulutas.com/etiket/resource-allocation/</loc></url>
   <url><loc>https://erenulutas.com/etiket/optimization/</loc></url>
   <url><loc>https://erenulutas.com/etiket/presto/</loc></url>
   <url><loc>https://erenulutas.com/etiket/query-engine/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/migration/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/gpu/</loc></url>
   <url><loc>https://erenulutas.com/etiket/compiler/</loc></url>
   <url><loc>https://erenulutas.com/etiket/safety/</loc></url>
   <url><loc>https://erenulutas.com/etiket/kill-switch/</loc></url>
   <url><loc>https://erenulutas.com/etiket/guardrails/</loc></url>
   <url><loc>https://erenulutas.com/etiket/spark/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/identity/</loc></url>
   <url><loc>https://erenulutas.com/etiket/web/</loc></url>
   <url><loc>https://erenulutas.com/etiket/feature-store/</loc></url>
   <url><loc>https://erenulutas.com/etiket/deployment/</loc></url>
   <url><loc>https://erenulutas.com/etiket/ci-cd/</loc></url>
   <url><loc>https://erenulutas.com/etiket/database/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/postgres/</loc></url>
   <url><loc>https://erenulutas.com/etiket/pki/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/incident/</loc></url>
   <url><loc>https://erenulutas.com/etiket/monitoring/</loc></url>
   <url><loc>https://erenulutas.com/etiket/ai-safety/</loc></url>
   <url><loc>https://erenulutas.com/etiket/developer-tools/</loc></url>
@@ -180,7 +216,6 @@
   <url><loc>https://erenulutas.com/etiket/cloudflare/</loc></url>
   <url><loc>https://erenulutas.com/etiket/rag/</loc></url>
   <url><loc>https://erenulutas.com/etiket/embeddings/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/privacy/</loc></url>
   <url><loc>https://erenulutas.com/etiket/search/</loc></url>
   <url><loc>https://erenulutas.com/etiket/microservices/</loc></url>
   <url><loc>https://erenulutas.com/etiket/attestation/</loc></url>
@@ -189,13 +224,11 @@
   <url><loc>https://erenulutas.com/etiket/data-platform/</loc></url>
   <url><loc>https://erenulutas.com/etiket/incident-response/</loc></url>
   <url><loc>https://erenulutas.com/etiket/openai/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/inference/</loc></url>
   <url><loc>https://erenulutas.com/etiket/scaling/</loc></url>
   <url><loc>https://erenulutas.com/etiket/java/</loc></url>
   <url><loc>https://erenulutas.com/etiket/dependency-management/</loc></url>
   <url><loc>https://erenulutas.com/etiket/netflix/</loc></url>
   <url><loc>https://erenulutas.com/etiket/containment/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/red-teaming/</loc></url>
   <url><loc>https://erenulutas.com/etiket/containers/</loc></url>
   <url><loc>https://erenulutas.com/etiket/isolation/</loc></url>
   <url><loc>https://erenulutas.com/etiket/infrastructure/</loc></url>
@@ -209,7 +242,6 @@
   <url><loc>https://erenulutas.com/etiket/kubernetes/</loc></url>
   <url><loc>https://erenulutas.com/etiket/prompt-caching/</loc></url>
   <url><loc>https://erenulutas.com/etiket/knowledge-graph/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/supply-chain/</loc></url>
   <url><loc>https://erenulutas.com/etiket/npm/</loc></url>
   <url><loc>https://erenulutas.com/etiket/capacity-planning/</loc></url>
   <url><loc>https://erenulutas.com/etiket/ai-assisted-development/</loc></url>
@@ -220,13 +252,9 @@
   <url><loc>https://erenulutas.com/etiket/tooling/</loc></url>
   <url><loc>https://erenulutas.com/etiket/multi-tenant/</loc></url>
   <url><loc>https://erenulutas.com/etiket/sqlite/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/protocol/</loc></url>
   <url><loc>https://erenulutas.com/etiket/video/</loc></url>
   <url><loc>https://erenulutas.com/etiket/loglama/</loc></url>
   <url><loc>https://erenulutas.com/etiket/fine-tuning/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/open-source/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/platform/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/serverless/</loc></url>
   <url><loc>https://erenulutas.com/etiket/industry/</loc></url>
   <url><loc>https://erenulutas.com/etiket/product/</loc></url>
   <url><loc>https://erenulutas.com/etiket/lakebase/</loc></url>
@@ -257,7 +285,6 @@
   <url><loc>https://erenulutas.com/etiket/proxy/</loc></url>
   <url><loc>https://erenulutas.com/etiket/connection-management/</loc></url>
   <url><loc>https://erenulutas.com/etiket/knowledge-management/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/mcp/</loc></url>
   <url><loc>https://erenulutas.com/etiket/zaman-serisi/</loc></url>
   <url><loc>https://erenulutas.com/etiket/temel-model/</loc></url>
   <url><loc>https://erenulutas.com/etiket/tahmin/</loc></url>
@@ -268,7 +295,6 @@
   <url><loc>https://erenulutas.com/etiket/yetkilendirme/</loc></url>
   <url><loc>https://erenulutas.com/etiket/olay-incelemesi/</loc></url>
   <url><loc>https://erenulutas.com/etiket/hardware/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/distributed-training/</loc></url>
   <url><loc>https://erenulutas.com/etiket/ai-infrastructure/</loc></url>
   <url><loc>https://erenulutas.com/etiket/stream-processing/</loc></url>
   <url><loc>https://erenulutas.com/etiket/build-vs-buy/</loc></url>
@@ -282,8 +308,6 @@
   <url><loc>https://erenulutas.com/etiket/rpc/</loc></url>
   <url><loc>https://erenulutas.com/etiket/python/</loc></url>
   <url><loc>https://erenulutas.com/etiket/interoperability/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/cloud/</loc></url>
-  <url><loc>https://erenulutas.com/etiket/rate-limiting/</loc></url>
   <url><loc>https://erenulutas.com/etiket/pipeline/</loc></url>
   <url><loc>https://erenulutas.com/etiket/postgresql/</loc></url>
   <url><loc>https://erenulutas.com/etiket/authentication/</loc></url>
